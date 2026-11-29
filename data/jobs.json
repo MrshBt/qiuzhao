@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28 07:21:35",
- "count": 10281,
+ "updated_at": "2026-11-29 06:54:20",
+ "count": 10334,
  "items": [
   {
    "company": "中煤地下空间科技（深圳）有限公司",
@@ -87,6 +87,45 @@
    "stale": true
   },
   {
+   "company": "麦格米特",
+   "type": "民企",
+   "location": "杭州、武汉、长沙、株洲、深圳、河源、东莞、西安、重庆、香港",
+   "positions": [
+    "后端开发",
+    "测试",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "产品",
+    "运营",
+    "项目",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "财务审计",
+    "行政",
+    "供应链",
+    "物流",
+    "工业类设计",
+    "贸易"
+   ],
+   "publish_date": "2026-11-28",
+   "deadline": "2027-01-04",
+   "link": "https://mp.weixin.qq.com/s/k-PePY3oNk_NcOL4ER-AYg",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "雄安科学园发展集团有限公司",
    "type": "国企/央企",
    "location": "雄安新区",
@@ -167,6 +206,106 @@
    }
   },
   {
+   "company": "雄安科学园发展集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "科技研发B岗（无人机方向）"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228779901505769179",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "博士",
+    "major": "控制科学与工程类、自动化类、电子信息类、机械工程类、力学类（工学）、航空宇航科学与技术类",
+    "industry": "科技推广和应用服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "雄安科学园发展集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "科技研发A岗（北斗方向）"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228779911236554456",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "博士",
+    "major": "电子信息类、信息与通信工程类、通信类、测绘科学与技术类、控制科学与工程类、航空宇航科学与技术类",
+    "industry": "科技推广和应用服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "雄安科学园发展集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "科技研发C岗"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228779891070340824",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "电子信息类、信息与通信工程类、自动化类、控制科学与工程类、航空航天类、计算机科学与技术类",
+    "industry": "科技推广和应用服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "雄安科学园发展集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "技术经理人"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228779850855354081",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "知识产权类、计算机科学与技术类、电子信息类、控制科学与工程类、航空宇航科学与技术类、材料科学与工程类",
+    "industry": "科技推广和应用服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "雄安科学园发展集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "法律合规岗"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228779922309517028",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "法律类",
+    "industry": "科技推广和应用服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
    "company": "雄安未来产业技术研究院",
    "type": "事业单位",
    "location": "雄安新区",
@@ -187,6 +326,75 @@
    }
   },
   {
+   "company": "雄安未来产业技术研究院",
+   "type": "事业单位",
+   "location": "雄安新区",
+   "positions": [
+    "产业服务岗 （人工智能领域）"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228794914647838433",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "自动化类、计算机类、计算机科学与技术类、电子科学与技术类、电子信息类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "雄安未来产业技术研究院",
+   "type": "事业单位",
+   "location": "雄安新区",
+   "positions": [
+    "产业服务岗 （新材料领域）"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-03-31",
+   "link": "https://www.iguopin.com/job/detail?id=228794896343895761",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "材料科学与工程类、化工与制药类、化学工程与技术类、材料类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "陕西延长石油（集团）有限责任公司",
+   "type": "民企",
+   "location": "西安、咸阳、延安、榆林",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "管理"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-14",
+   "link": "https://mp.weixin.qq.com/s/Z7KQhsTrZimfgtssywu-vg",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "长江证券股份有限公司",
    "type": "民企",
    "location": "湖北省武汉市江汉区淮海路88号长江证券大厦",
@@ -198,6 +406,32 @@
    "link": "https://job.xju.edu.cn/Web/Employ/NetEmployDetails?YDRq-EmkD0iUqWPEtdfKDm66gzrmblKXnTxdjrgq6LM=.shtml",
    "source": "xinjiang_xju",
    "batch": "本地招聘",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "金华银行",
+   "type": "银行",
+   "location": "杭州、温州、嘉兴、湖州、金华、衢州、台州",
+   "positions": [
+    "风控",
+    "证券类",
+    "投融资",
+    "银行",
+    "保险",
+    "市场/营销",
+    "销售类",
+    "客服",
+    "商务",
+    "管理",
+    "管理培训生",
+    "咨询/调研"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-30",
+   "link": "https://mp.weixin.qq.com/s/6mQCvFHz5ZjgpXjSMJNv_A",
+   "source": "nowcoder",
+   "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
   },
@@ -322,6 +556,233 @@
    "extra": {}
   },
   {
+   "company": "舟山中远海运重工",
+   "type": "民企",
+   "location": "舟山",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "财务审计",
+    "人事",
+    "行政"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-04",
+   "link": "https://mp.weixin.qq.com/s/KKcoE1l2RJJHYTu1R2UJ-w",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "联想",
+   "type": "民企",
+   "location": "哈尔滨、苏州、杭州、合肥、厦门、济南、武汉、深圳、成都、西安、北京、上海、重庆、天津",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "产品",
+    "运营",
+    "项目",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "财务审计",
+    "人事",
+    "供应链",
+    "物流",
+    "交互/设计",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-12",
+   "link": "https://mp.weixin.qq.com/s/2iEWoyR6jq3hldfKRoQLEQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "美图",
+   "type": "民企",
+   "location": "厦门、深圳",
+   "positions": [
+    "人工智能/算法",
+    "产品",
+    "运营"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-02",
+   "link": "https://mp.weixin.qq.com/s/Yc_YTdR75327M1vqruRQfA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "盛剑科技",
+   "type": "民企",
+   "location": "上海",
+   "positions": [
+    "测试",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "项目"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-07",
+   "link": "https://mp.weixin.qq.com/s/_HWRmid_tVKB296hDInH9Q",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "益丰",
+   "type": "民企",
+   "location": "石家庄、南京、南昌、武汉、长沙、株洲、湘潭、岳阳、广州、天津",
+   "positions": [
+    "运营",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-29",
+   "link": "https://mp.weixin.qq.com/s/uOAGW23fMZoeRH7hBsJQhw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "珠海赛纬",
+   "type": "民企",
+   "location": "合肥、淮南、抚州、珠海",
+   "positions": [
+    "研发工程师",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "技术支持",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "财务审计",
+    "人事",
+    "行政",
+    "供应链",
+    "物流",
+    "生物制药"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-03",
+   "link": "https://mp.weixin.qq.com/s/CaQ7Rebyd4KBcV5lHFjfWg",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "潍柴",
+   "type": "民企",
+   "location": "青岛、烟台、潍坊",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "硬件工程师",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "产品",
+    "运营",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "供应链",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-30",
+   "link": "https://mp.weixin.qq.com/s/qpckz7Q4dyx_MuGuH293uQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "深圳虾皮信息科技有限公司",
+   "type": "互联网",
+   "location": "深圳、北京、上海",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "产品"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-29",
+   "link": "https://mp.weixin.qq.com/s/tGQEEWt6P4ei33TjaHEi_A",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "深圳乐有家",
    "type": "民企",
    "location": "深圳",
@@ -342,6 +803,134 @@
    }
   },
   {
+   "company": "淘米游戏",
+   "type": "互联网",
+   "location": "上海",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "运营",
+    "游戏策划",
+    "市场/营销",
+    "商务",
+    "影视媒体",
+    "交互/设计",
+    "动画/特效",
+    "游戏设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-01",
+   "link": "https://mp.weixin.qq.com/s/pOJJgVGUpqSZLX4EYpgOOA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "江铜铜箔",
+   "type": "民企",
+   "location": "南昌、上饶",
+   "positions": [
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-10-30",
+   "link": "https://gzw.jiangxi.gov.cn/jxsgzw/rczp/content/content_2108089728449982464.html",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "杭州地铁",
+   "type": "民企",
+   "location": "杭州",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "运营",
+    "管理",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "科研",
+    "交互/设计",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-29",
+   "link": "https://mp.weixin.qq.com/s/xIzvjY8nfgcN6Ku5k3PAFQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "智元机器人",
+   "type": "民企",
+   "location": "深圳、北京、上海",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "运营",
+    "风控",
+    "投融资",
+    "咨询/调研",
+    "人事",
+    "供应链",
+    "物流",
+    "交互/设计",
+    "工业类设计",
+    "服装/纺织/皮革"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-04",
+   "link": "https://mp.weixin.qq.com/s/ievAaSr2EWy_-9H2w8WRoA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "新疆水发建设集团有限公司",
    "type": "民企",
    "location": "新疆乌鲁木齐",
@@ -353,6 +942,110 @@
    "link": "https://job.xju.edu.cn/Web/Employ/NetEmployDetails?4KgGcV0mrOk2hi3qDFozilr64GFJ0N2ay7xKu3ZC3rA=.shtml",
    "source": "xinjiang_xju",
    "batch": "本地招聘",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "敦豪全球货运",
+   "type": "民企",
+   "location": "上海",
+   "positions": [
+    "管理",
+    "管理培训生",
+    "咨询/调研",
+    "供应链",
+    "物流"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-01",
+   "link": "https://mp.weixin.qq.com/s/5RGHiFvjpm_dDhxHy7q8Ng",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "捷豹路虎",
+   "type": "民企",
+   "location": "上海",
+   "positions": [
+    "数据",
+    "机械",
+    "汽车制造",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "风控",
+    "投融资",
+    "市场/营销",
+    "管理",
+    "管理培训生",
+    "咨询/调研",
+    "财务审计",
+    "供应链",
+    "物流"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-22",
+   "link": "https://mp.weixin.qq.com/s/X9CcW3lXanb-lXfpEdPWuw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "招商银行",
+   "type": "银行",
+   "location": "石家庄、唐山、廊坊、雄安新区、太原、晋城、朔州、吕梁、沈阳、锦州、营口、盘锦、吉林、南京、无锡、徐州、苏州、南通、连云港、盐城、扬州、镇江、泰州、宁波、温州、嘉兴、绍兴、金华、衢州、舟山、台州、芜湖、马鞍山、六安、厦门、莆田、三明、泉州、漳州、龙岩、宁德、南昌、景德镇、九江、上饶、济南、青岛、淄博、烟台、潍坊、济宁、威海、日照、临沂、聊城、武汉、十堰、宜昌、襄阳、孝感、荆州、株洲、湘潭、娄底、深圳、江门、湛江、清远、中山、三亚、成都、泸州、绵阳、乐山、六盘水、遵义、昆明、曲靖、丽江、兰州、西宁、乌鲁木齐、石河子、北京、上海、天津",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "运营",
+    "风控",
+    "证券类",
+    "投融资",
+    "银行",
+    "保险",
+    "市场/营销",
+    "销售类",
+    "公关媒介",
+    "客服",
+    "商务",
+    "影视媒体",
+    "管理",
+    "管理培训生",
+    "咨询/调研",
+    "人事",
+    "行政"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-03",
+   "link": "https://career.cmbchina.com/notice/school",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "广州市教育局",
+   "type": "民企",
+   "location": "广州",
+   "positions": [
+    "教育"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-02",
+   "link": "https://jyj.gz.gov.cn/yw/tzgg/content/post_11030312.html",
+   "source": "nowcoder",
+   "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
   },
@@ -375,6 +1068,174 @@
     "industry": "医疗健康",
     "salary": "13000-16000元/月"
    }
+  },
+  {
+   "company": "小红书",
+   "type": "互联网",
+   "location": "杭州、武汉、广州、深圳、北京、上海",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "通信",
+    "技术支持",
+    "产品",
+    "运营",
+    "项目",
+    "用户研究",
+    "市场/营销",
+    "客服",
+    "影视媒体",
+    "咨询/调研",
+    "人事",
+    "交互/设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-01",
+   "link": "https://mp.weixin.qq.com/s/e-b5IdGDRxA4JVtca2InPg",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "宗申动力",
+   "type": "民企",
+   "location": "东莞、重庆",
+   "positions": [
+    "后端开发",
+    "测试",
+    "人工智能/算法",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "市场/营销",
+    "商务",
+    "贸易"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-09",
+   "link": "https://mp.weixin.qq.com/s/o3dAYfoynnjoUW73nOpZag",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "天士力",
+   "type": "民企",
+   "location": "上海、天津",
+   "positions": [
+    "产品",
+    "运营",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "影视媒体",
+    "生物制药"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-03",
+   "link": "https://mp.weixin.qq.com/s/ePETqTloqsPAw8PhQP9qMQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "大昌行集团",
+   "type": "民企",
+   "location": "重庆",
+   "positions": [
+    "市场/营销",
+    "销售类",
+    "商务",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "供应链",
+    "物流",
+    "贸易"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-08",
+   "link": "https://mp.weixin.qq.com/s/zC40QQjUSrFrVTHxHF-IRw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "唐人神",
+   "type": "民企",
+   "location": "南京、株洲、广州、上海",
+   "positions": [
+    "机械",
+    "化工",
+    "电气/自动化",
+    "技术支持",
+    "运营",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "管理培训生",
+    "咨询/调研",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "供应链",
+    "物流",
+    "护士/护理",
+    "医生/医技"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-12-09",
+   "link": "https://mp.weixin.qq.com/s/apHlVpY-4C8WKfRnW5UQqA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "合肥市建设投资控股（集团）有限公司",
+   "type": "民企",
+   "location": "合肥",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "项目",
+    "投融资",
+    "咨询/调研"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-21",
+   "link": "https://mp.weixin.qq.com/s/Icfq8Szv9c9BNhlPR3KnXQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
   },
   {
    "company": "南京元数信息技术有限公司",
@@ -470,8 +1331,7 @@
     "major": "计算机类",
     "industry": "研究和试验发展",
     "nature": "事业单位"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京立德未来助学公益基金会",
@@ -518,6 +1378,76 @@
    "extra": {}
   },
   {
+   "company": "光源资本",
+   "type": "民企",
+   "location": "深圳、北京、上海、香港",
+   "positions": [
+    "运营",
+    "风控",
+    "投融资",
+    "市场/营销",
+    "商务",
+    "咨询/调研",
+    "财务审计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-04",
+   "link": "https://mp.weixin.qq.com/s/eh42SQIRWzrnmXuCTBMznQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "余杭农商银行",
+   "type": "银行",
+   "location": "杭州",
+   "positions": [
+    "运营",
+    "风控",
+    "证券类",
+    "投融资",
+    "银行",
+    "保险",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "管理培训生",
+    "咨询/调研"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-15",
+   "link": "https://mp.weixin.qq.com/s/yJeXWfQVEIXm1cgmw_4TBA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "仲利国际",
+   "type": "民企",
+   "location": "石家庄、沈阳、大连、南京、无锡、徐州、苏州、南通、扬州、杭州、宁波、温州、金华、台州、合肥、福州、厦门、泉州、南昌、济南、青岛、郑州、武汉、长沙、广州、深圳、东莞、中山、南宁、成都、西安、北京、上海、重庆、天津",
+   "positions": [
+    "风控",
+    "投融资",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "咨询/调研",
+    "财务审计",
+    "法务"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-04",
+   "link": "https://mp.weixin.qq.com/s/ZPIOQfpnfz6GDTjMe71m6w",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "中远海运科技股份有限公司",
    "type": "国企/央企",
    "location": "上海",
@@ -558,6 +1488,163 @@
    }
   },
   {
+   "company": "中油测井",
+   "type": "民企",
+   "location": "廊坊、盘锦、吉林、松原、大庆、西安、乌鲁木齐、克拉玛依、哈密、重庆、天津",
+   "positions": [
+    "后端开发",
+    "测试",
+    "数据",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "管理",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "交互/设计",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-10-14",
+   "link": "https://mp.weixin.qq.com/s/1Q9uroVzweAU9lT2Lt6Zcw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "中水珠江",
+   "type": "民企",
+   "location": "广州",
+   "positions": [
+    "机械",
+    "电气/自动化",
+    "能源",
+    "技术支持",
+    "项目",
+    "管理",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务",
+    "工业类设计",
+    "房地产",
+    "设计装修与市政建设"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2026-11-19",
+   "link": "https://mp.weixin.qq.com/s/2invCZV43ePOBIucgtYZTQ",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "中国钢研科技集团有限公司",
+   "type": "国企/央企",
+   "location": "石家庄、包头、沈阳、南京、常州、苏州、镇江、昆山、合肥、青岛、淄博、平度、武汉、株洲、深圳、成都、德阳、西安、渭南、北京、上海、天津",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "产品",
+    "项目",
+    "市场/营销",
+    "销售类",
+    "客服",
+    "商务",
+    "管理",
+    "财务审计",
+    "法务",
+    "交互/设计",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-05",
+   "link": "https://mp.weixin.qq.com/s/xtYbQv1hmy3MQZPE18j0Bw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "中国信科-数据所（兴唐公司）",
+   "type": "国企/央企",
+   "location": "武汉、东莞、西安、北京、上海",
+   "positions": [
+    "后端开发",
+    "测试",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "项目",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "工业类设计"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-04",
+   "link": "https://mp.weixin.qq.com/s/3LicXzJL7ZQE3BdXW0UDZA",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "中国人保财险滁州市分公司",
+   "type": "国企/央企",
+   "location": "滁州",
+   "positions": [
+    "运营",
+    "保险",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理",
+    "管理培训生",
+    "咨询/调研",
+    "财务审计",
+    "人事",
+    "行政",
+    "法务"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-04-24",
+   "link": "https://career.ahnu.edu.cn/info/1008/35992.htm",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "东莞证券股份有限公司深圳龙岗腾飞路证券营业部",
    "type": "国企/央企",
    "location": "深圳-龙岗区",
@@ -575,8 +1662,7 @@
     "major": "经济学全类、理学全类",
     "industry": "资本市场服务",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海鸿杰科技有限公司",
@@ -600,6 +1686,56 @@
    }
   },
   {
+   "company": "上海莱士血液制品股份有限公司",
+   "type": "民企",
+   "location": "上海",
+   "positions": [
+    "研发工程师",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "技术支持",
+    "管理",
+    "生物制药"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-03",
+   "link": "https://mp.weixin.qq.com/s/4K5bwt2EojOKhIWWgAQ2iw",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
+   "company": "上海外服",
+   "type": "民企",
+   "location": "厦门、广州、深圳、上海",
+   "positions": [
+    "后端开发",
+    "前端开发",
+    "客户端开发",
+    "测试",
+    "数据",
+    "运维",
+    "人工智能/算法",
+    "研发工程师",
+    "销售技术支持",
+    "产品",
+    "运营",
+    "市场/营销",
+    "销售类",
+    "商务",
+    "管理培训生"
+   ],
+   "publish_date": "2026-11-27",
+   "deadline": "2027-01-02",
+   "link": "https://mp.weixin.qq.com/s/72O5M5R0i_9Gf02OKv6g_A",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "青岛兰石重型机械设备有限公司",
    "type": "国企/央企",
    "location": "青岛-黄岛区",
@@ -617,8 +1753,7 @@
     "major": "船舶与海洋工程装备类、机械类、材料类、能源动力类、装备制造全类、机械设计制造类",
     "industry": "专用设备制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "雄安传媒有限公司",
@@ -698,6 +1833,46 @@
    "type": "国企/央企",
    "location": "北京-丰台区",
    "positions": [
+    "软件工程师（C++上位机）"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2027-02-23",
+   "link": "https://www.iguopin.com/job/detail?id=228776324720758498",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "电子信息类、自动化类、控制科学与工程类、计算机类、软件工程类",
+    "industry": "航天",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "航天新长征大道科技有限公司",
+   "type": "国企/央企",
+   "location": "北京-丰台区",
+   "positions": [
+    "FPGA工程师"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2027-02-23",
+   "link": "https://www.iguopin.com/job/detail?id=228776732675542753",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "电子信息类、电子与信息全类、仪器类、自动化类、电气类、控制科学与工程类、计算机类",
+    "industry": "航天",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "航天新长征大道科技有限公司",
+   "type": "国企/央企",
+   "location": "北京-丰台区",
+   "positions": [
     "工控系统工程师"
    ],
    "publish_date": "2026-11-26",
@@ -711,50 +1886,7 @@
     "major": "电气类、仪器类、电气工程类、机械类、通信类、电子信息类、控制科学与工程类、自动化类",
     "industry": "航天",
     "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "航天新长征大道科技有限公司",
-   "type": "国企/央企",
-   "location": "北京-丰台区",
-   "positions": [
-    "系统集成工程师"
-   ],
-   "publish_date": "2026-11-26",
-   "deadline": "2027-02-23",
-   "link": "https://www.iguopin.com/job/detail?id=228775986911514322",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "控制科学与工程类、计算机类、仪器科学与技术类、电子信息类、电气类、自动化类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "航天新长征大道科技有限公司",
-   "type": "国企/央企",
-   "location": "北京-丰台区",
-   "positions": [
-    "硬件工程师"
-   ],
-   "publish_date": "2026-11-26",
-   "deadline": "2027-02-23",
-   "link": "https://www.iguopin.com/job/detail?id=228776516853436129",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "控制科学与工程类、仪器类、电气工程类、计算机类、电子信息类、通信类、自动化类、电气类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "自贡硬质合金有限责任公司",
@@ -858,6 +1990,126 @@
    }
   },
   {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "会计"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785683873926881",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "经济学类",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "土建工程师"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785683202838241",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "建筑学类",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "演员"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785680300379873",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "音乐与舞蹈学类",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "宣传"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785685031554785",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "专业不限",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "演艺策划岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785680887582433",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "专业不限",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "深圳锦绣中华发展有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "促销员兼部门文员"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785681827106529",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "专业不限",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
    "company": "深圳世界之窗有限公司",
    "type": "国企/央企",
    "location": "深圳",
@@ -875,8 +2127,27 @@
     "major": "建筑学类",
     "industry": "文化艺术业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
+  },
+  {
+   "company": "深圳世界之窗有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "规划设计师"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785678941425377",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "建筑学类",
+    "industry": "文化艺术业",
+    "nature": "国企/央企"
+   }
   },
   {
    "company": "海南人才集团有限公司",
@@ -896,8 +2167,7 @@
     "major": "管理学全类、财经商贸全类、经济学全类、文学全类",
     "industry": "租赁和商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "沪东重机有限公司",
@@ -935,6 +2205,26 @@
    "extra": {
     "education": "本科",
     "major": "经济与贸易类、外国语言文学类、国际商务类",
+    "industry": "批发和零售业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "江西江铃进出口有限责任公司",
+   "type": "国企/央企",
+   "location": "南昌",
+   "positions": [
+    "海外汽车服务工程师"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2027-02-23",
+   "link": "https://www.iguopin.com/job/detail?id=228787529954889444",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "机械类、能源动力类、交通运输类",
     "industry": "批发和零售业",
     "nature": "国企/央企"
    }
@@ -1014,8 +2304,7 @@
     "major": "护理学类、护理类、健康管理与促进类",
     "industry": "其他金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "广州小鹏汽车科技有限公司",
@@ -1113,7 +2402,8 @@
     "major": "机械类",
     "industry": "制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "天津银行股份有限公司",
@@ -1219,11 +2509,31 @@
    "type": "国企/央企",
    "location": "吉林",
    "positions": [
-    "前台接待"
+    "培训专员"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228785696893046497",
+   "link": "https://www.iguopin.com/job/detail?id=228785697480249057",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "工商管理类",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "吉林省松花湖国际度假区开发有限公司",
+   "type": "国企/央企",
+   "location": "吉林",
+   "positions": [
+    "酒店接待岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785696171626209",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -1239,17 +2549,17 @@
    "type": "国企/央企",
    "location": "吉林",
    "positions": [
-    "培训专员"
+    "消防监控员"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228785697480249057",
+   "link": "https://www.iguopin.com/job/detail?id=228785698084228833",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "工商管理类",
+    "major": "电子信息类",
     "industry": "商务服务业",
     "nature": "国企/央企"
    }
@@ -1272,8 +2582,7 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "南水北调水网智慧科技（重庆）股份有限公司",
@@ -1293,8 +2602,7 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "南水北调水网智慧科技（重庆）股份有限公司",
@@ -1314,8 +2622,7 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "南京国免机场出境免税品有限公司",
@@ -1342,27 +2649,6 @@
    "type": "国企/央企",
    "location": "非洲",
    "positions": [
-    "国际采购与物流（北方爆破科技有限公司）(J13740)"
-   ],
-   "publish_date": "2026-11-26",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=228788593965928145",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "经济学全类、管理学全类",
-    "industry": "其他采矿业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "北方爆破科技有限公司",
-   "type": "国企/央企",
-   "location": "非洲",
-   "positions": [
     "海外市场开发（北方爆破科技有限公司）(J13741)"
    ],
    "publish_date": "2026-11-26",
@@ -1376,8 +2662,7 @@
     "major": "经济学全类、管理学全类",
     "industry": "其他采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京航天神舟实创科技有限公司",
@@ -1397,8 +2682,7 @@
     "major": "软件工程类、网络空间安全类、计算机科学与技术类、电子信息类、自动化类",
     "industry": "居民服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京海天创高网络技术有限公司",
@@ -1570,8 +2854,7 @@
     "major": "电子科学与技术类、化学工程与技术类、材料类、机械类、化学类、材料科学与工程类、材料科学与工程类、冶金工程类、能源动力类、材料与化工类、机械工程类",
     "industry": "其他制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中邮智行汽车科技（上海）有限公司",
@@ -1591,8 +2874,7 @@
     "major": "工商管理类、理学全类、工学全类、管理科学与工程类",
     "industry": "零售业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中科器湖北有限公司",
@@ -1612,7 +2894,8 @@
     "major": "",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中煤（深圳）研究院有限责任公司",
@@ -1632,25 +2915,64 @@
     "major": "",
     "industry": "煤炭开采和洗选业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
    "type": "国企/央企",
    "location": "中卫",
    "positions": [
-    "调度员"
+    "风控合规岗"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228785686440840929",
+   "link": "https://www.iguopin.com/job/detail?id=228785687883681505",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "详见职位描述",
+    "major": "审计类",
+    "industry": "娱乐业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅（宁夏）沙坡头旅游景区有限公司",
+   "type": "国企/央企",
+   "location": "中卫",
+   "positions": [
+    "展馆设备操作员"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785685736197857",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "计算机科学与技术类",
+    "industry": "娱乐业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅（宁夏）沙坡头旅游景区有限公司",
+   "type": "国企/央企",
+   "location": "中卫",
+   "positions": [
+    "审计岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785687145484001",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "审计类",
     "industry": "娱乐业",
     "nature": "国企/央企"
    }
@@ -1673,8 +2995,27 @@
     "major": "法律类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
+  },
+  {
+   "company": "中旅（云南）旅游发展有限公司",
+   "type": "国企/央企",
+   "location": "大理",
+   "positions": [
+    "讲解员"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785689410408161",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
   },
   {
    "company": "中旅西南（重庆）旅游发展有限公司",
@@ -1717,22 +3058,42 @@
    }
   },
   {
-   "company": "中旅广西德天瀑布旅游开发有限公司",
+   "company": "中旅森泊（深圳）旅游度假有限公司",
    "type": "国企/央企",
-   "location": "崇左",
+   "location": "深圳",
    "positions": [
-    "工程运维岗"
+    "品牌宣传岗"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228785694074474209",
+   "link": "https://www.iguopin.com/job/detail?id=228785700080717537",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "电气类",
-    "industry": "其他服务业",
+    "major": "详见职位描述",
+    "industry": "住宿业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅森泊（深圳）旅游度假有限公司",
+   "type": "国企/央企",
+   "location": "深圳",
+   "positions": [
+    "成本核算岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785698721763041",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "土木工程类",
+    "industry": "住宿业",
     "nature": "国企/央企"
    }
   },
@@ -1761,17 +3122,77 @@
    "type": "国企/央企",
    "location": "崇左",
    "positions": [
-    "仓库管理员"
+    "工程运维岗"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228785692094762721",
+   "link": "https://www.iguopin.com/job/detail?id=228785694074474209",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "物流管理与工程类",
+    "major": "电气类",
+    "industry": "其他服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅广西德天瀑布旅游开发有限公司",
+   "type": "国企/央企",
+   "location": "崇左",
+   "positions": [
+    "运营分析专员"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785690198937313",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "工商管理类",
+    "industry": "其他服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅广西德天瀑布旅游开发有限公司",
+   "type": "国企/央企",
+   "location": "崇左",
+   "positions": [
+    "市场推广岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785693403385569",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "旅游管理类",
+    "industry": "其他服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中旅广西德天瀑布旅游开发有限公司",
+   "type": "国企/央企",
+   "location": "崇左",
+   "positions": [
+    "声乐器乐演艺岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228785692799405793",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "音乐与舞蹈学类",
     "industry": "其他服务业",
     "nature": "国企/央企"
    }
@@ -1801,11 +3222,51 @@
    "type": "国企/央企",
    "location": "北京-西城区",
    "positions": [
-    "安全技术岗"
+    "系统开发岗"
    ],
    "publish_date": "2026-11-26",
    "deadline": "2026-12-14",
-   "link": "https://www.iguopin.com/job/detail?id=228764423685148389",
+   "link": "https://www.iguopin.com/job/detail?id=228764423685213925",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "计算机类",
+    "industry": "软件和信息技术服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国金融电子化集团有限公司",
+   "type": "国企/央企",
+   "location": "北京-西城区",
+   "positions": [
+    "安全评估岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-14",
+   "link": "https://www.iguopin.com/job/detail?id=228764423701925605",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "计算机类",
+    "industry": "软件和信息技术服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国金融电子化集团有限公司",
+   "type": "国企/央企",
+   "location": "北京-大兴区",
+   "positions": [
+    "应用开发岗"
+   ],
+   "publish_date": "2026-11-26",
+   "deadline": "2026-12-14",
+   "link": "https://www.iguopin.com/job/detail?id=228764423668371173",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -1834,8 +3295,7 @@
     "major": "安全科学与工程类、安全科学与工程类、环境科学与工程类、环境科学与工程类",
     "industry": "军工行业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国环球租赁有限公司",
@@ -2041,7 +3501,8 @@
     "major": "软件工程类、计算机科学与技术类、计算机类",
     "industry": "专用设备制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国东方电气集团有限公司",
@@ -2061,7 +3522,8 @@
     "major": "材料类",
     "industry": "专用设备制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "东莞证券股份有限公司江门分公司",
@@ -2102,8 +3564,7 @@
     "major": "法学全类、理学全类、工学全类、文学全类、新闻传播全类、经济学全类、哲学全类、教育学全类、管理学全类、公共管理与服务全类、其他专业全类",
     "industry": "其他金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海协芯盛科技有限公司",
@@ -2144,7 +3605,8 @@
     "major": "机械设计制造类、机电设备类、自动化类、汽车制造类",
     "industry": "汽车制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "重庆红宇摩擦制品有限公司",
@@ -2164,7 +3626,8 @@
     "major": "计算机类、计算机科学与技术类、软件工程类、电子信息类、自动化类",
     "industry": "汽车制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "琼海海中免免税品有限公司",
@@ -2365,7 +3828,8 @@
     "major": "",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "桂林长海发展有限责任公司",
@@ -2442,7 +3906,8 @@
     "major": "道路运输类",
     "industry": "科学研究和技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新疆中远海运物流供应链有限公司",
@@ -2462,7 +3927,8 @@
     "major": "网络空间安全类、计算机科学与技术类、安全科学与工程类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "广州电力机车有限公司",
@@ -2513,7 +3979,8 @@
     "major": "物流管理与工程类、国际商务类、经济与贸易类、物流类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "安徽江汽物流有限公司",
@@ -2533,7 +4000,8 @@
     "major": "工业工程类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "安徽江汽物流有限公司",
@@ -2553,7 +4021,8 @@
     "major": "物流管理与工程类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "安徽江汽物流有限公司",
@@ -2573,7 +4042,8 @@
     "major": "汽车制造类、交通运输类、物流管理与工程类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "字节跳动",
@@ -2634,7 +4104,8 @@
     "major": "药学类、基础医学类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国药集团新疆新特药业有限公司",
@@ -2654,7 +4125,8 @@
     "major": "中药学类、中药学类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国药集团新疆新特药业有限公司",
@@ -2674,7 +4146,8 @@
     "major": "基础医学类、药学类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国网北京市电力公司",
@@ -2714,11 +4187,11 @@
    "type": "国企/央企",
    "location": "哈尔滨-香坊区",
    "positions": [
-    "管理职能岗"
+    "项目经理"
    ],
    "publish_date": "2026-11-25",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228606407610470115",
+   "link": "https://www.iguopin.com/job/detail?id=228606451298340547",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -2734,11 +4207,11 @@
    "type": "国企/央企",
    "location": "哈尔滨-香坊区",
    "positions": [
-    "项目经理"
+    "管理职能岗"
    ],
    "publish_date": "2026-11-25",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=228606451298340547",
+   "link": "https://www.iguopin.com/job/detail?id=228606407610470115",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -2764,6 +4237,46 @@
    "deadline_note": "",
    "extra": {
     "education": "本科",
+    "major": "工学全类",
+    "industry": "通用设备制造业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "哈尔滨锅炉厂有限责任公司",
+   "type": "国企/央企",
+   "location": "哈尔滨-香坊区",
+   "positions": [
+    "设计工程师"
+   ],
+   "publish_date": "2026-11-25",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228607027226611416",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "工学全类",
+    "industry": "通用设备制造业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "哈尔滨锅炉厂有限责任公司",
+   "type": "国企/央企",
+   "location": "哈尔滨-香坊区",
+   "positions": [
+    "研发工程师"
+   ],
+   "publish_date": "2026-11-25",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=228607127134932690",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
     "major": "工学全类",
     "industry": "通用设备制造业",
     "nature": "国企/央企"
@@ -2823,7 +4336,8 @@
     "major": "护理学类、临床医学类、生物医学工程类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "华创新材",
@@ -3017,7 +4531,8 @@
     "major": "工学全类",
     "industry": "航天",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京脑科学与类脑研究所",
@@ -3037,7 +4552,8 @@
     "major": "",
     "industry": "研究和试验发展",
     "nature": "事业单位"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京掌上先机网络科技有限公司",
@@ -3094,7 +4610,8 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京外企人力资源服务有限公司海淀分公司",
@@ -3114,7 +4631,8 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "冶金工业规划研究院",
@@ -3187,7 +4705,8 @@
     "major": "旅游管理类",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中青博联整合营销顾问股份有限公司",
@@ -3249,8 +4768,7 @@
     "major": "理学全类、计算机科学与技术类、电子信息类、软件工程类、交通运输全类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中远海运物流供应链有限公司西南分公司",
@@ -3270,7 +4788,8 @@
     "major": "经济与贸易类、外国语言文学类、交通运输类、物流管理与工程类",
     "industry": "道路运输业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中软信息技术创新有限公司",
@@ -3353,7 +4872,8 @@
     "major": "地质资源与地质工程类、地理学类、环境科学与工程类",
     "industry": "科学研究和技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中煤科工集团南京设计研究院有限公司",
@@ -3394,7 +4914,8 @@
     "major": "详见职位描述",
     "industry": "互联网和相关服务",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中建电子商务有限责任公司",
@@ -3414,7 +4935,8 @@
     "major": "心理学类、应用心理类、心理学类、统计学类、应用统计类、统计学类",
     "industry": "互联网和相关服务",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国金融电子化集团有限公司",
@@ -3741,7 +5263,8 @@
     "major": "详见职位描述",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -3761,7 +5284,8 @@
     "major": "工商管理类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -3781,7 +5305,8 @@
     "major": "应用统计类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（上海）免税品有限公司",
@@ -3801,7 +5326,8 @@
     "major": "详见职位描述",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免日上互联科技有限公司",
@@ -3821,7 +5347,8 @@
     "major": "电子商务类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免日上互联科技有限公司",
@@ -3841,7 +5368,8 @@
     "major": "物流管理与工程类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免投资发展有限公司",
@@ -3861,7 +5389,8 @@
     "major": "旅游管理类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免投资发展有限公司",
@@ -3881,7 +5410,8 @@
     "major": "旅游管理类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "东风汽车集团有限公司",
@@ -3901,7 +5431,8 @@
     "major": "计算机类",
     "industry": "汽车制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "东风汽车集团有限公司",
@@ -3921,7 +5452,8 @@
     "major": "经济学全类、财务会计类、金融类、经济贸易类、工商管理类",
     "industry": "汽车制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "上海益诺思生物技术股份有限公司",
@@ -4023,8 +5555,7 @@
     "major": "机械类、机械工程类",
     "industry": "研究和试验发展",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "苏州江南航天机电工业有限公司",
@@ -4867,8 +6398,7 @@
     "major": "管理学全类",
     "industry": "批发和零售业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "东方马都（天津）有限公司",
@@ -5171,29 +6701,7 @@
     "major": "材料科学与工程类、能源动力与材料全类",
     "industry": "其他制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "钢研昊普（苏州）创新中心有限公司",
-   "type": "国企/央企",
-   "location": "苏州-吴中区",
-   "positions": [
-    "质量工程师（装备制造）"
-   ],
-   "publish_date": "2026-11-23",
-   "deadline": "2027-02-20",
-   "link": "https://www.iguopin.com/job/detail?id=228338134927019162",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "材料类、机械设计制造类、能源动力与材料全类",
-    "industry": "其他制造业",
-    "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "钢研昊普（苏州）创新中心有限公司",
@@ -5465,8 +6973,7 @@
     "major": "理学全类、工学全类",
     "industry": "制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "深圳华森建筑与工程设计顾问有限公司",
@@ -5570,8 +7077,7 @@
     "major": "公安管理类",
     "industry": "交通运输、仓储和邮政业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "海南海控人才服务有限公司",
@@ -5719,8 +7225,7 @@
     "major": "法学类",
     "industry": "航空运输业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "江苏新合路航运有限公司",
@@ -5740,8 +7245,7 @@
     "major": "文学全类",
     "industry": "航空运输业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "柳州长虹航天技术有限公司",
@@ -6100,8 +7604,7 @@
     "major": "电子与信息全类",
     "industry": "批发业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国电投宁夏能源铝业科技工程有限公司",
@@ -6337,27 +7840,6 @@
    "type": "国企/央企",
    "location": "潍坊-诸城市",
    "positions": [
-    "北汽福田2026届校园招聘-国内营销经理"
-   ],
-   "publish_date": "2026-11-23",
-   "deadline": "2027-02-20",
-   "link": "https://www.iguopin.com/job/detail?id=228365670549556382",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "详见职位描述",
-    "industry": "制造业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "北汽福田汽车股份有限公司诸城奥铃汽车厂",
-   "type": "国企/央企",
-   "location": "潍坊-诸城市",
-   "positions": [
     "北汽福田2026届校园招聘-质量工程师"
    ],
    "publish_date": "2026-11-23",
@@ -6371,8 +7853,27 @@
     "major": "软件工程类、电子信息类、能源动力类、工学全类、计算机类、机械类、交通运输类、机械设计制造类、自动化类、汽车制造类、电气类",
     "industry": "制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
+  },
+  {
+   "company": "北汽福田汽车股份有限公司诸城奥铃汽车厂",
+   "type": "国企/央企",
+   "location": "潍坊-诸城市",
+   "positions": [
+    "北汽福田2026届校园招聘-国内营销经理"
+   ],
+   "publish_date": "2026-11-23",
+   "deadline": "2027-02-20",
+   "link": "https://www.iguopin.com/job/detail?id=228365670549556382",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "制造业",
+    "nature": "国企/央企"
+   }
   },
   {
    "company": "北京立德未来助学公益基金会",
@@ -6455,7 +7956,8 @@
     "major": "",
     "industry": "企业服务",
     "salary": "12-30K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "亚太建设科技信息研究院有限公司",
@@ -6629,8 +8131,7 @@
     "major": "",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国电建集团华中电力设计研究院有限公司",
@@ -6650,8 +8151,7 @@
     "major": "",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国电建集团华中电力设计研究院有限公司",
@@ -6671,8 +8171,7 @@
     "major": "",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国电建集团华中电力设计研究院有限公司",
@@ -6692,8 +8191,7 @@
     "major": "",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国电建集团华中电力设计研究院有限公司",
@@ -6713,8 +8211,7 @@
     "major": "",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国建筑设计研究院有限公司",
@@ -6755,8 +8252,7 @@
     "major": "马克思主义理论类、中共党史党建学类、政治学类、中国语言文学类",
     "industry": "土木工程建筑业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国人民大学出版社有限公司",
@@ -6776,8 +8272,7 @@
     "major": "社会工作类、社会学类",
     "industry": "文化、体育和娱乐业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国东方电气集团有限公司",
@@ -6797,8 +8292,7 @@
     "major": "工业工程类、管理科学与工程类",
     "industry": "专用设备制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中储粮集团",
@@ -8015,7 +9509,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新毅东",
@@ -8035,7 +9530,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新毅东",
@@ -8055,7 +9551,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新毅东",
@@ -8075,7 +9572,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-25K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "巴音郭楞蒙古自治州水利水电勘测设计有限责任公司",
@@ -12447,8 +13945,7 @@
     "major": "力学类（理学）、力学类（工学）、机械类、机械工程类、能源动力类、航空航天类、航空宇航科学与技术类",
     "industry": "专用设备制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国东方电气集团有限公司",
@@ -12509,8 +14006,7 @@
     "major": "药学类、药学类",
     "industry": "研究和试验发展",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海核工程研究设计院股份有限公司",
@@ -15672,8 +17168,7 @@
     "major": "电气工程类、自动化类、机械工程类",
     "industry": "批发业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国投智能信息科技股份有限公司",
@@ -19826,7 +21321,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "镭神技术（深圳）股份有限公司",
@@ -19839,7 +21335,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "铋盛半导体（深圳）有限公司",
@@ -19908,7 +21405,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "研祥集团",
@@ -19998,7 +21496,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "广州爱帛服饰有限公司",
@@ -20011,7 +21510,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "广州市尺道室内装饰设计有限公司",
@@ -20024,7 +21524,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "天津联合益农科技有限公司",
@@ -20054,7 +21555,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "北京航天情报与信息研究所",
@@ -20142,7 +21644,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "中金所数据有限公司",
@@ -20211,7 +21714,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "中国化工橡胶",
@@ -21161,7 +22665,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-25K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "慧策（掌上先机）",
@@ -23287,8 +24792,7 @@
     "major": "",
     "industry": "资本市场服务",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "镇江中远海运物流有限公司",
@@ -25859,8 +27363,7 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "深圳软牛科技集团股份有限公司",
@@ -26075,7 +27578,8 @@
     "major": "医学全类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国电投绿色能源（通榆）有限公司",
@@ -26345,8 +27849,7 @@
     "major": "财务会计类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "人民日报数字传播有限公司",
@@ -26582,8 +28085,7 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国旅行社总社（上海）有限公司北京分公司",
@@ -26645,8 +28147,7 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中化学科学技术研究有限公司",
@@ -27033,7 +28534,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "精智达",
@@ -27079,7 +28581,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "甘肃中核弘源企业管理有限公司",
@@ -27092,7 +28595,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "湖南黄金洞矿业有限责任公司",
@@ -27226,7 +28730,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "江铃汽车",
@@ -27464,7 +28969,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "广州乐牛软件科技有限公司",
@@ -27513,7 +29019,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "太平人寿保险有限公司重庆分公司",
@@ -27533,8 +29040,7 @@
     "major": "",
     "industry": "保险业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "大昌行集团",
@@ -27547,7 +29053,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "国药集团新疆新特药业有限公司",
@@ -27637,7 +29144,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "国投生物能源（鸡东）有限公司",
@@ -27750,7 +29258,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "和为机电",
@@ -27805,7 +29314,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "南通对外贸易集团",
@@ -27818,7 +29328,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "卓识基金",
@@ -28027,7 +29538,8 @@
     "major": "工业工程类、物流管理与工程类",
     "industry": "研究和试验发展",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "云南省贵金属新材料控股集团股份有限公司",
@@ -28159,7 +29671,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "中科器湖北有限公司",
@@ -28214,7 +29727,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "中新联进出口有限公司",
@@ -28378,7 +29892,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "中国东方电气集团有限公司",
@@ -29106,7 +30621,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "15-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29126,7 +30642,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29146,7 +30663,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29166,7 +30684,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29186,7 +30705,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29206,7 +30726,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29226,7 +30747,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29246,7 +30768,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29266,7 +30789,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29286,7 +30810,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29306,7 +30831,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29326,7 +30852,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29346,7 +30873,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29366,7 +30894,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29386,7 +30915,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29406,7 +30936,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29426,7 +30957,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29446,7 +30978,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29466,7 +30999,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29486,7 +31020,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29506,7 +31041,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29526,7 +31062,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29546,7 +31083,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29566,7 +31104,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29586,7 +31125,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29606,7 +31146,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29626,7 +31167,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29646,7 +31188,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29666,7 +31209,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29686,7 +31230,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29706,7 +31251,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29726,7 +31272,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29746,7 +31293,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29766,7 +31314,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29786,7 +31335,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29806,7 +31356,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29826,7 +31377,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29846,7 +31398,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29866,7 +31419,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29886,7 +31440,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29906,7 +31461,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29926,7 +31482,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29946,7 +31503,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29966,7 +31524,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -29986,7 +31545,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30006,7 +31566,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30026,7 +31587,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30046,7 +31608,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30066,7 +31629,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30086,7 +31650,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30106,7 +31671,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30126,7 +31692,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30146,7 +31713,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30166,7 +31734,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30186,7 +31755,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30206,7 +31776,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30226,7 +31797,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30246,7 +31818,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30266,7 +31839,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "新华三",
@@ -30286,7 +31860,8 @@
     "major": "",
     "industry": "硬件",
     "salary": "11-15K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "慧策（掌上先机）",
@@ -31606,7 +33181,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电科三十二所",
@@ -31626,7 +33202,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电科三十二所",
@@ -31646,7 +33223,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电科三十二所",
@@ -31666,7 +33244,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电科三十二所",
@@ -31686,7 +33265,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电科三十二所",
@@ -31706,7 +33286,8 @@
     "major": "",
     "industry": "研究所",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国电建集团贵阳勘测设计研究院有限公司",
@@ -35454,8 +37035,7 @@
     "major": "",
     "industry": "金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中电（普安）发电有限责任公司",
@@ -36195,8 +37775,7 @@
     "major": "详见职位描述",
     "industry": "汽车制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "江苏金石稀土有限公司",
@@ -36473,7 +38052,8 @@
     "major": "",
     "industry": "消费生活",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "携程",
@@ -36493,7 +38073,8 @@
     "major": "",
     "industry": "消费生活",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "慧策（掌上先机）",
@@ -37763,8 +39344,7 @@
     "major": "兽医学类、生物医学工程类、生物科学类、生物工程类、基础医学类、动物医学类",
     "industry": "其他制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中材锂膜有限公司",
@@ -37994,7 +39574,8 @@
     "major": "",
     "industry": "游戏",
     "salary": "10-20K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "雄安人才服务有限公司",
@@ -40247,8 +41828,7 @@
     "major": "",
     "industry": "专业技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国投金城冶金有限责任公司",
@@ -42747,8 +44327,7 @@
     "major": "艺术设计类",
     "industry": "零售业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "华润雪花啤酒（中国）有限公司",
@@ -42847,7 +44426,8 @@
     "major": "",
     "industry": "企业服务",
     "salary": "15-30K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京外企德科人力资源服务上海有限公司",
@@ -43259,8 +44839,7 @@
     "major": "经济学类、金融学类",
     "industry": "金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中煤航测遥感集团有限公司",
@@ -45376,8 +46955,7 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "贝壳找房",
@@ -45397,8 +46975,7 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "贝壳找房",
@@ -45418,8 +46995,7 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "贝壳找房",
@@ -45439,8 +47015,7 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "翁源红岭矿业有限责任公司",
@@ -45565,8 +47140,7 @@
     "major": "",
     "industry": "人工智能",
     "salary": "8-12K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -45586,8 +47160,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "6-8K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -45607,8 +47180,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "6-8K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -45628,8 +47200,547 @@
     "major": "",
     "industry": "消费生活",
     "salary": "6-8K/月"
-   },
-   "stale": true
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "福建",
+   "positions": [
+    "招商岗-厦门城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474041",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "宁波、金华",
+   "positions": [
+    "工程物业岗-宁波城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474040",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "苏州",
+   "positions": [
+    "工程物业岗-苏州城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474039",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "安徽",
+   "positions": [
+    "工程物业岗-合肥城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474038",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "湖州、杭州、绍兴、嘉兴",
+   "positions": [
+    "工程物业岗-杭州城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474037",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南京",
+   "positions": [
+    "工程物业岗-南京城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474036",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "福建",
+   "positions": [
+    "工程物业岗-厦门城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474035",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南京",
+   "positions": [
+    "市场岗-南京城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474034",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南京",
+   "positions": [
+    "营运岗-南京城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474033",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南京",
+   "positions": [
+    "招商岗-南京城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474021",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南昌",
+   "positions": [
+    "工程物业岗-南昌城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474014",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "赣州、南昌、抚州",
+   "positions": [
+    "市场岗-南昌城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474013",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南昌、抚州、赣州",
+   "positions": [
+    "营运岗-南昌城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474012",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南昌",
+   "positions": [
+    "招商岗-南昌城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474011",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "大庆、哈尔滨、绥化、鸡西、齐齐哈尔、佳木斯、牡丹江",
+   "positions": [
+    "工程物业岗-哈尔滨城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474010",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "石家庄、天津",
+   "positions": [
+    "工程物业岗-天津城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474009",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南宁、桂林、柳州、海口、北海、贵港、玉林",
+   "positions": [
+    "营运岗-南宁城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474008",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "淄博、东营、泰安、菏泽、临沂、枣庄、滨州、聊城、济南、济宁、德州",
+   "positions": [
+    "工程物业岗-济南城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474007",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "北京",
+   "positions": [
+    "工程物业岗-北京城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474006",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "沈阳、大连",
+   "positions": [
+    "工程物业岗-大连城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474005",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "玉林、桂林",
+   "positions": [
+    "市场岗-南宁城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474004",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "呼和浩特",
+   "positions": [
+    "工程物业岗-呼和浩特城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474003",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "威海、青岛、烟台、潍坊、日照",
+   "positions": [
+    "工程物业岗-青岛城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474002",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "通化、延边朝鲜族自治、吉林、长春、四平",
+   "positions": [
+    "工程物业岗-长春城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474001",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "柳州",
+   "positions": [
+    "工程物业岗-南宁城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/474000",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "南宁",
+   "positions": [
+    "招商岗-南宁城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/473999",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
+  },
+  {
+   "company": "珠海万达商管",
+   "type": "民企",
+   "location": "长沙",
+   "positions": [
+    "招商岗-长沙城市公司-万新生-27届"
+   ],
+   "publish_date": "2026-10-30",
+   "deadline": "2027-04-29",
+   "link": "https://www.nowcoder.com/jobs/detail/473998",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "消费生活",
+    "salary": "6-8K/月"
+   }
   },
   {
    "company": "猛士科技（襄阳）有限公司",
@@ -46171,8 +48282,7 @@
     "major": "",
     "industry": "电商",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "乐凯光电材料有限公司",
@@ -50376,8 +52486,7 @@
     "major": "",
     "industry": "未知",
     "salary": "8-10K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "航天科工（长沙）新材料研究院有限公司",
@@ -50484,8 +52593,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50505,8 +52613,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50526,8 +52633,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50547,8 +52653,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50568,8 +52673,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50589,8 +52693,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50610,8 +52713,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50631,8 +52733,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50652,8 +52753,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50673,8 +52773,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50694,8 +52793,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "6000-8000元/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50715,8 +52813,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50736,8 +52833,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50757,8 +52853,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50778,8 +52873,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50799,8 +52893,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50820,8 +52913,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50841,8 +52933,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50862,8 +52953,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50883,8 +52973,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50904,8 +52993,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50925,8 +53013,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50946,8 +53033,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50967,8 +53053,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -50988,8 +53073,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51009,8 +53093,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51030,8 +53113,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51051,8 +53133,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51072,8 +53153,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51093,8 +53173,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51114,8 +53193,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51135,8 +53213,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51156,8 +53233,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -51177,8 +53253,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "湖南省融资担保集团有限公司",
@@ -51336,8 +53411,7 @@
     "major": "",
     "industry": "电商",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "拼多多集团-PDD",
@@ -51358,8 +53432,7 @@
     "major": "",
     "industry": "电商",
     "salary": ""
-   },
-   "stale": true
+   }
   },
   {
    "company": "恩菲雄安科技发展有限公司",
@@ -51690,7 +53763,8 @@
     "major": "",
     "industry": "金融业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国投期货有限公司",
@@ -51753,8 +53827,7 @@
     "major": "",
     "industry": "零售",
     "salary": "20-30K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "华为HUAWEI",
@@ -52049,8 +54122,7 @@
     "major": "",
     "industry": "企业服务",
     "salary": "5-6K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京华微世纪科技有限公司",
@@ -53857,8 +55929,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "6-8K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "珠海万达商管",
@@ -53878,8 +55949,7 @@
     "major": "",
     "industry": "消费生活",
     "salary": "12-15K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "湖南长银五八消费金融股份有限公司",
@@ -54564,8 +56634,7 @@
     "major": "",
     "industry": "硬件",
     "salary": "20-40K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北矿检测技术股份有限公司",
@@ -57577,8 +59646,7 @@
     "major": "",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国投人力资源服务有限公司",
@@ -58101,7 +60169,8 @@
     "major": "",
     "industry": "硬件",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "华为HUAWEI",
@@ -65335,8 +67404,7 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": "3-4K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京航天世纪规划设计院有限公司",
@@ -69108,7 +71176,8 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京外企人力资源服务有限公司海淀分公司",
@@ -72454,8 +74523,7 @@
     "major": "马克思主义理论类、水利工程类、工商管理类、公共管理类",
     "industry": "水利管理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国贸促会专利商标事务所有限公司",
@@ -72827,8 +74895,7 @@
     "major": "",
     "industry": "企业服务",
     "salary": "10-25K/月"
-   },
-   "stale": true
+   }
   },
   {
    "company": "三一集团",
@@ -93651,8 +95718,7 @@
     "major": "电气工程类、应用经济学类、保险类、工商管理类、能源动力类",
     "industry": "保险业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国家核安保技术中心",
@@ -99604,7 +101670,8 @@
    "source": "nowcoder",
    "batch": "27届秋招",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "奥克斯",
@@ -100461,8 +102528,7 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "新疆君徕云璟酒店有限公司",
@@ -101076,8 +103142,7 @@
     "major": "哲学类",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国建筑材料工业地质勘查中心辽宁总队",
@@ -101328,8 +103393,7 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "辽宁港口集团有限公司",
@@ -101840,11 +103904,11 @@
    "type": "国企/央企",
    "location": "中国",
    "positions": [
-    "餐厅服务大使"
+    "前台服务大使"
    ],
    "publish_date": "2026-09-30",
    "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=220284571822850052",
+   "link": "https://www.iguopin.com/job/detail?id=220284571369865220",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -101853,8 +103917,7 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "海南省出版发行集团有限公司",
@@ -101937,7 +104000,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "浙江浙能电力工程技术有限公司",
@@ -102086,27 +104150,6 @@
    "type": "国企/央企",
    "location": "杭州-上城区",
    "positions": [
-    "大堂副理"
-   ],
-   "publish_date": "2026-09-30",
-   "deadline": "2026-12-31",
-   "link": "https://www.iguopin.com/job/detail?id=220284561504862212",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "专业不限",
-    "industry": "住宿业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "杭州维景大酒店有限公司",
-   "type": "国企/央企",
-   "location": "杭州-上城区",
-   "positions": [
     "工程储备"
    ],
    "publish_date": "2026-09-30",
@@ -102120,8 +104163,7 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "易普力股份有限公司",
@@ -102141,8 +104183,7 @@
     "major": "经济学类",
     "industry": "其他采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "易普力股份有限公司",
@@ -103909,8 +105950,7 @@
     "major": "旅游全类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中旅（北京）自驾旅游管理有限公司",
@@ -104014,8 +106054,7 @@
     "major": "旅游全类",
     "industry": "住宿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中旅旅行互联科技（北京）有限公司",
@@ -104203,8 +106242,7 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中旅国际会议展览有限公司",
@@ -104723,7 +106761,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海口）国际免税城有限公司",
@@ -104743,7 +106782,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海南）数字科技有限公司",
@@ -104784,7 +106824,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（北京）商贸有限公司",
@@ -104804,7 +106845,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（北京）免税品有限公司",
@@ -104887,7 +106929,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免白云机场免税品（广州）有限公司",
@@ -104970,7 +107013,8 @@
     "major": "专业不限",
     "industry": "批发和零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "上海奥萌尼科技有限公司",
@@ -114601,7 +116645,8 @@
     "major": "",
     "industry": "硬件",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "华为HUAWEI",
@@ -121743,7 +123788,8 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "UCloud",
@@ -121763,7 +123809,8 @@
     "major": "",
     "industry": "互联网综合 ",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "UCloud",
@@ -204985,28 +207032,6 @@
    "extra": {}
   },
   {
-   "company": "蚂蚁集团",
-   "type": "互联网",
-   "location": "上海",
-   "positions": [
-    "财富平台-Agent算法工程师工程师",
-    "2027届"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-30",
-   "link": "https://www.nowcoder.com/jobs/detail/464215",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "互联网综合 ",
-    "salary": "30-50K/月"
-   },
-   "stale": true
-  },
-  {
    "company": "美成空间",
    "type": "民企",
    "location": "深圳",
@@ -205024,35 +207049,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "精智达",
-   "type": "民企",
-   "location": "南京、无锡、苏州、合肥、武汉、深圳、上海",
-   "positions": [
-    "后端开发",
-    "测试",
-    "硬件工程师",
-    "电子/半导体",
-    "通信",
-    "技术支持",
-    "产品",
-    "运营",
-    "市场/营销",
-    "销售类",
-    "人事",
-    "供应链",
-    "交互/设计",
-    "工业类设计"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-21",
-   "link": "https://job.zzu.edu.cn/campus/view/id/1018845",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
   },
   {
    "company": "科大国创云网科技有限公司",
@@ -205089,27 +207085,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "湖北省投资引导基金有限公司",
-   "type": "银行/金融",
-   "location": "武汉",
-   "positions": [
-    "风控",
-    "管理",
-    "管理培训生",
-    "咨询/调研",
-    "财务审计",
-    "法务"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-09-03",
-   "link": "https://www.jobhb.com/content/2/2456",
-   "source": "nowcoder",
-   "batch": "26春招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
   },
   {
    "company": "海艺互娱",
@@ -205174,45 +207149,6 @@
    "extra": {}
   },
   {
-   "company": "波克",
-   "type": "互联网",
-   "location": "上海",
-   "positions": [
-    "后端开发",
-    "前端开发",
-    "客户端开发",
-    "测试",
-    "数据",
-    "运维",
-    "人工智能/算法",
-    "研发工程师",
-    "销售技术支持",
-    "产品",
-    "运营",
-    "游戏策划",
-    "项目",
-    "用户研究",
-    "市场/营销",
-    "公关媒介",
-    "商务",
-    "管理",
-    "财务审计",
-    "行政",
-    "法务",
-    "交互/设计",
-    "动画/特效",
-    "游戏设计"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-25",
-   "link": "https://ccnu.91wllm.cn/campus/view/id/1001811",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
-  },
-  {
    "company": "汉德车桥",
    "type": "民企",
    "location": "西安、铜川、宝鸡",
@@ -205240,35 +207176,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "杭州网易云音乐科技有限公司",
-   "type": "民企",
-   "location": "杭州、广州、北京",
-   "positions": [
-    "后端开发",
-    "前端开发",
-    "客户端开发",
-    "测试",
-    "数据",
-    "运维",
-    "人工智能/算法",
-    "研发工程师",
-    "销售技术支持",
-    "产品",
-    "运营",
-    "市场/营销",
-    "公关媒介",
-    "商务"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-23",
-   "link": "https://mp.weixin.qq.com/s/AIXW9Yr1IHA06pGlbNdFvA",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
   },
   {
    "company": "星网锐捷",
@@ -205318,94 +207225,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "昆仑万维",
-   "type": "民企",
-   "location": "北京",
-   "positions": [
-    "【校招岗】市场运营(A142163)",
-    "2027届"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-12-31",
-   "link": "https://www.nowcoder.com/jobs/detail/464224",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "人工智能",
-    "salary": "20-40K/月"
-   },
-   "stale": true
-  },
-  {
-   "company": "昆仑万维",
-   "type": "民企",
-   "location": "北京",
-   "positions": [
-    "【校招岗】产品运营(A180825)",
-    "2027届"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-12-31",
-   "link": "https://www.nowcoder.com/jobs/detail/464222",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "人工智能",
-    "salary": "20-40K/月"
-   },
-   "stale": true
-  },
-  {
-   "company": "昆仑万维",
-   "type": "民企",
-   "location": "北京",
-   "positions": [
-    "【校招岗】产品经理(A83584)",
-    "2027届"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-12-31",
-   "link": "https://www.nowcoder.com/jobs/detail/464220",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "",
-    "industry": "人工智能",
-    "salary": "20-40K/月"
-   },
-   "stale": true
-  },
-  {
-   "company": "昆仑万维",
-   "type": "民企",
-   "location": "北京",
-   "positions": [
-    "【校招岗】研发工程师(A150497)",
-    "2027届"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-12-31",
-   "link": "https://www.nowcoder.com/jobs/detail/464218",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "人工智能",
-    "salary": "20-40K/月"
-   },
-   "stale": true
   },
   {
    "company": "慧策（掌上先机）",
@@ -205898,27 +207717,6 @@
    "extra": {}
   },
   {
-   "company": "大连市西岗区朴新科技文化培训学校",
-   "type": "事业单位",
-   "location": "大连",
-   "positions": [
-    "运营",
-    "市场/营销",
-    "销售类",
-    "客服",
-    "商务",
-    "教育"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-23",
-   "link": "https://mp.weixin.qq.com/s/OeYctR0fzHQMNP8IIrxENg",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
-  },
-  {
    "company": "国泰海通证券股份有限公司天津分公司",
    "type": "银行/金融",
    "location": "天津",
@@ -206173,27 +207971,6 @@
    "extra": {}
   },
   {
-   "company": "北京医疗健康大模型有限公司",
-   "type": "国企/央企",
-   "location": "北京-西城区",
-   "positions": [
-    "医疗平台运营经理"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-31",
-   "link": "https://www.iguopin.com/job/detail?id=216001132101632180",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "",
-    "major": "",
-    "industry": "互联网和相关服务",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
    "company": "勇仕网络",
    "type": "互联网",
    "location": "厦门",
@@ -206214,111 +207991,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "内蒙古航天红岗机械有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "复合材料设计研发岗"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-10",
-   "link": "https://www.iguopin.com/job/detail?id=215875561367535805",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "材料类、机械类、材料科学与工程类、材料与化工类、化学工程与技术类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红岗机械有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "先进复合材料研发岗"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-10",
-   "link": "https://www.iguopin.com/job/detail?id=215875561082323133",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "材料类、化学工程与技术类、机械类、航空宇航科学与技术类、材料与化工类、化学类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红岗机械有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "机械制造工艺岗"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-10",
-   "link": "https://www.iguopin.com/job/detail?id=215875562156064957",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "机械类、力学类（工学）、航空航天类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红岗机械有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "焊接技术工艺岗"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-10",
-   "link": "https://www.iguopin.com/job/detail?id=215875561635971261",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "机械类、材料类、材料与化工类、冶金工程类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红岗机械有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "复合材料成型工艺岗"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-08-10",
-   "link": "https://www.iguopin.com/job/detail?id=215875562642604221",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "机械类、材料类、化学工程与技术类、纺织类、航空航天类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
   },
   {
    "company": "全国中小企业股份转让系统有限责任公司",
@@ -206353,24 +208025,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "乐信圣文",
-   "type": "民企",
-   "location": "成都",
-   "positions": [
-    "运营",
-    "人事",
-    "交互/设计"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-20",
-   "link": "https://lexinshengwen-dingtalk.mokahr.com/campus-recruitment/lexinshengwen/92298#/jobs",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
   },
   {
    "company": "中远海运船员管理有限公司",
@@ -206460,153 +208114,6 @@
    "extra": {}
   },
   {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "电气工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144278160670948",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "电气类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "通信工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144279184081124",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "信息与通信工程类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "",
-   "positions": [
-    "地质工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144279687397604",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "环境工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144281499336932",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "环境科学与工程类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "造价工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144281901990116",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "工程管理类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "软件工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144282354974948",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "计算机科学与技术类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国能源建设集团云南省电力设计院有限公司",
-   "type": "国企/央企",
-   "location": "昆明-盘龙区",
-   "positions": [
-    "结构工程师"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2027-06-30",
-   "link": "https://www.iguopin.com/job/detail?id=216144690729189613",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "土木工程类",
-    "industry": "专业技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
    "company": "中国电信云计算分公司",
    "type": "国企/央企",
    "location": "北京、上海",
@@ -206648,153 +208155,6 @@
    "batch": "27届秋招",
    "deadline_note": "",
    "extra": {}
-  },
-  {
-   "company": "中国五洲工程设计集团有限公司",
-   "type": "国企/央企",
-   "location": "北京-西城区",
-   "positions": [
-    "产线技术研发岗（控制方向）(J14323)"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-27",
-   "link": "https://www.iguopin.com/job/detail?id=216074270160191668",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "工业工程类、机械工程类、机械类、机械设计制造类",
-    "industry": "兵器",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国—东盟信息港股份有限公司",
-   "type": "国企/央企",
-   "location": "泰国",
-   "positions": [
-    "2027届国际培训生（英语）"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-27",
-   "link": "https://www.iguopin.com/job/detail?id=216040060695347393",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "工学全类、管理学全类、电子与信息全类、财经商贸全类、翻译类、经济学全类、公共管理与服务全类、外国语言文学类、理学全类",
-    "industry": "软件和信息技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国—东盟信息港股份有限公司",
-   "type": "国企/央企",
-   "location": "南宁-良庆区",
-   "positions": [
-    "2027届财务培训生"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-27",
-   "link": "https://www.iguopin.com/job/detail?id=216037864742322370",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "财经商贸全类",
-    "industry": "软件和信息技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中国—东盟信息港股份有限公司",
-   "type": "国企/央企",
-   "location": "马来西亚",
-   "positions": [
-    "2027届国际培训生（马来西亚）"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-11-27",
-   "link": "https://www.iguopin.com/job/detail?id=216039033678069944",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "经济学全类、电子与信息全类、财经商贸全类、公共管理与服务全类、管理学全类、外国语言文学类、翻译类、理学全类、工学全类",
-    "industry": "软件和信息技术服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中交投资有限公司",
-   "type": "国企/央企",
-   "location": "中国",
-   "positions": [
-    "智慧交通规划岗(J48503)"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-31",
-   "link": "https://www.iguopin.com/job/detail?id=216026461033726146",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "交通运输全类、城市规划类",
-    "industry": "金融业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中交投资有限公司",
-   "type": "国企/央企",
-   "location": "中国",
-   "positions": [
-    "投资拓展岗(J48502)"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-31",
-   "link": "https://www.iguopin.com/job/detail?id=216026133475360948",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "国际法学类、金融学类、经济学类",
-    "industry": "金融业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中交投资有限公司",
-   "type": "国企/央企",
-   "location": "中国",
-   "positions": [
-    "投资拓展与合规管理岗(J48511)"
-   ],
-   "publish_date": "2026-08-30",
-   "deadline": "2026-10-10",
-   "link": "https://www.iguopin.com/job/detail?id=216050127796699316",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "经济学全类、法学全类、金融类",
-    "industry": "金融业",
-    "nature": "国企/央企"
-   },
-   "stale": true
   },
   {
    "company": "上海航空电器有限公司",
@@ -211667,33 +213027,6 @@
    "extra": {}
   },
   {
-   "company": "珠海赛纬",
-   "type": "民企",
-   "location": "合肥、淮南、抚州、珠海",
-   "positions": [
-    "研发工程师",
-    "机械",
-    "化工",
-    "电气/自动化",
-    "技术支持",
-    "市场/营销",
-    "商务",
-    "财务审计",
-    "人事",
-    "行政",
-    "法务",
-    "供应链",
-    "物流"
-   ],
-   "publish_date": "2026-08-17",
-   "deadline": "2026-09-16",
-   "link": "https://mp.weixin.qq.com/s/WnijcmSytloAPmQs_fwl-A?click_id=335232203",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {}
-  },
-  {
    "company": "湖北绿色家园",
    "type": "民企",
    "location": "武汉、仙桃",
@@ -213201,27 +214534,6 @@
    "extra": {}
   },
   {
-   "company": "深圳虾皮信息科技有限公司",
-   "type": "互联网",
-   "location": "广州、深圳、北京、上海",
-   "positions": [
-    "后端开发",
-    "人工智能/算法",
-    "产品",
-    "市场/营销",
-    "商务",
-    "供应链",
-    "物流"
-   ],
-   "publish_date": "2026-08-13",
-   "deadline": "2026-10-12",
-   "link": "https://mp.weixin.qq.com/s/rM-7m73S3MT0VLiOCaP6_g",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {}
-  },
-  {
    "company": "淘宝闪购",
    "type": "互联网",
    "location": "杭州、北京、上海",
@@ -214460,48 +215772,6 @@
    "extra": {}
   },
   {
-   "company": "华为HUAWEI",
-   "type": "民企",
-   "location": "南京",
-   "positions": [
-    "通用软件开发工程师（可申请二次换岗重测）",
-    "2027届"
-   ],
-   "publish_date": "2026-08-07",
-   "deadline": "2026-12-15",
-   "link": "https://www.nowcoder.com/jobs/detail/458718",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "硬件",
-    "salary": "20-40K/月"
-   }
-  },
-  {
-   "company": "华为HUAWEI",
-   "type": "民企",
-   "location": "杭州",
-   "positions": [
-    "通用软件开发工程师（可申请二次换岗重测）",
-    "2027届"
-   ],
-   "publish_date": "2026-08-07",
-   "deadline": "2026-12-21",
-   "link": "https://www.nowcoder.com/jobs/detail/458717",
-   "source": "nowcoder_jobs",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "硬件",
-    "salary": "20-40K/月"
-   }
-  },
-  {
    "company": "凯读投资",
    "type": "民企",
    "location": "北京",
@@ -214545,49 +215815,6 @@
    "publish_date": "2026-08-06",
    "deadline": "2026-09-29",
    "link": "https://mp.weixin.qq.com/s/3CnZ5Zn1nsyDxNdDfycxiw",
-   "source": "nowcoder",
-   "batch": "27届秋招",
-   "deadline_note": "",
-   "extra": {}
-  },
-  {
-   "company": "联想",
-   "type": "民企",
-   "location": "哈尔滨、苏州、杭州、合肥、厦门、济南、武汉、深圳、成都、西安、北京、上海、重庆、天津",
-   "positions": [
-    "后端开发",
-    "前端开发",
-    "客户端开发",
-    "测试",
-    "数据",
-    "运维",
-    "人工智能/算法",
-    "研发工程师",
-    "销售技术支持",
-    "硬件工程师",
-    "电子/半导体",
-    "通信",
-    "技术支持",
-    "机械",
-    "化工",
-    "电气/自动化",
-    "产品",
-    "运营",
-    "项目",
-    "市场/营销",
-    "销售类",
-    "商务",
-    "管理",
-    "财务审计",
-    "人事",
-    "供应链",
-    "物流",
-    "交互/设计",
-    "工业类设计"
-   ],
-   "publish_date": "2026-08-06",
-   "deadline": "2026-11-13",
-   "link": "https://mp.weixin.qq.com/s/d_yzv-jqsiFhvXBzqa0CNQ",
    "source": "nowcoder",
    "batch": "27届秋招",
    "deadline_note": "",
@@ -217247,31 +218474,6 @@
    "extra": {}
   },
   {
-   "company": "智元机器人",
-   "type": "民企",
-   "location": "深圳、北京、上海",
-   "positions": [
-    "后端开发",
-    "数据",
-    "人工智能/算法",
-    "研发工程师",
-    "硬件工程师",
-    "电子/半导体",
-    "通信",
-    "技术支持",
-    "化工",
-    "电气/自动化",
-    "交互/设计"
-   ],
-   "publish_date": "2026-07-03",
-   "deadline": "2026-08-23",
-   "link": "https://mp.weixin.qq.com/s/YtVOtxKeyXX7IH6bL_4Y5A",
-   "source": "nowcoder",
-   "batch": "27秋招",
-   "deadline_note": "",
-   "extra": {}
-  },
-  {
    "company": "固胜智能",
    "type": "民企",
    "location": "武汉、深圳",
@@ -218909,6 +220111,35 @@
    "extra": {}
   },
   {
+   "company": "涂鸦智能",
+   "type": "民企",
+   "location": "杭州、深圳",
+   "positions": [
+    "后端开发",
+    "测试",
+    "数据",
+    "人工智能/算法",
+    "研发工程师",
+    "硬件工程师",
+    "电子/半导体",
+    "通信",
+    "技术支持",
+    "机械",
+    "化工",
+    "电气/自动化",
+    "能源",
+    "产品",
+    "运营"
+   ],
+   "publish_date": "2026-04-21",
+   "deadline": "2027-06-29",
+   "link": "https://mp.weixin.qq.com/s/3rpItyxEfQ1BzTmI87rK0g",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "东风汽车集团股份有限公司乘用车公司",
    "type": "国企/央企",
    "location": "武汉",
@@ -219103,6 +220334,27 @@
    }
   },
   {
+   "company": "普特",
+   "type": "民企",
+   "location": "深圳",
+   "positions": [
+    "中试工程师（27届校招）",
+    "2027届"
+   ],
+   "publish_date": "2026-02-10",
+   "deadline": "2027-06-29",
+   "link": "https://www.nowcoder.com/jobs/detail/432887",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "硬件",
+    "salary": "8-12K/月"
+   }
+  },
+  {
    "company": "最右",
    "type": "互联网",
    "location": "武汉、北京",
@@ -219188,6 +220440,31 @@
    }
   },
   {
+   "company": "迪卡侬",
+   "type": "互联网",
+   "location": "杭州、深圳、上海、天津",
+   "positions": [
+    "产品",
+    "运营",
+    "市场/营销",
+    "销售类",
+    "公关媒介",
+    "商务",
+    "管理",
+    "咨询/调研",
+    "供应链",
+    "物流",
+    "交互/设计"
+   ],
+   "publish_date": "2025-05-22",
+   "deadline": "2027-01-02",
+   "link": "https://mp.weixin.qq.com/s/z3_V28_E_I8X_aoGUzQ54Q",
+   "source": "nowcoder",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {}
+  },
+  {
    "company": "拼多多集团-PDD",
    "type": "互联网",
    "location": "上海",
@@ -219248,6 +220525,26 @@
     "major": "",
     "industry": "金融",
     "salary": ""
+   }
+  },
+  {
+   "company": "中山市乐有家房地产经纪有限公司云锦一分公司",
+   "type": "民企",
+   "location": "深圳",
+   "positions": [
+    "26届/27届营销储干，可实习，00后团队"
+   ],
+   "publish_date": "2024-11-29",
+   "deadline": "2027-09-30",
+   "link": "https://www.nowcoder.com/jobs/detail/368104",
+   "source": "nowcoder_jobs",
+   "batch": "27届秋招",
+   "deadline_note": "",
+   "extra": {
+    "education": "",
+    "major": "",
+    "industry": "房地产 ",
+    "salary": "8-18K/月"
    }
   },
   {
