@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26 05:29:23",
- "count": 7812,
+ "updated_at": "2026-12-27 05:17:15",
+ "count": 7810,
  "items": [
   {
    "company": "中煤地下空间科技（深圳）有限公司",
@@ -43,6 +43,26 @@
     "nature": "国企/央企"
    },
    "stale": true
+  },
+  {
+   "company": "中国家用电器研究院",
+   "type": "事业单位",
+   "location": "北京-西城区",
+   "positions": [
+    "标准化工程师"
+   ],
+   "publish_date": "2027-01-04",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232810821292398846",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "机械工程类、电气工程类、信息与通信工程类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
   },
   {
    "company": "中国家用电器研究院",
@@ -107,6 +127,86 @@
   {
    "company": "中国家用电器研究院",
    "type": "事业单位",
+   "location": "北京-西城区",
+   "positions": [
+    "声学设计工程师"
+   ],
+   "publish_date": "2027-01-04",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232810821292464382",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "建筑学类、物理学类、力学类（理学）",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "中国家用电器研究院",
+   "type": "事业单位",
+   "location": "北京-大兴区",
+   "positions": [
+    "检测及标准技术\n研发工程师"
+   ],
+   "publish_date": "2027-01-04",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232810821292595454",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "机械类、自动化类、仪器科学与技术类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "中国家用电器研究院",
+   "type": "事业单位",
+   "location": "北京-西城区",
+   "positions": [
+    "项目工程师"
+   ],
+   "publish_date": "2027-01-04",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232810821292529918",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "电气工程类、仪器科学与技术类、动力工程及工程热物理类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "中国家用电器研究院",
+   "type": "事业单位",
+   "location": "北京-通州区",
+   "positions": [
+    "失效分析工程师"
+   ],
+   "publish_date": "2027-01-04",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232810821275687166",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "材料科学与工程类、计算机科学与技术类、控制科学与工程类",
+    "industry": "专业技术服务业",
+    "nature": "事业单位"
+   }
+  },
+  {
+   "company": "中国家用电器研究院",
+   "type": "事业单位",
    "location": "北京-通州区",
    "positions": [
     "机器人检测工程师"
@@ -144,6 +244,46 @@
     "nature": "国企/央企"
    },
    "stale": true
+  },
+  {
+   "company": "广东深蓝智汇信息技术服务有限公司",
+   "type": "互联网",
+   "location": "广州",
+   "positions": [
+    "寒假工校园代理（兼职）"
+   ],
+   "publish_date": "2026-12-26",
+   "deadline": "2027-02-28",
+   "link": "https://www.nowcoder.com/jobs/detail/478080",
+   "source": "nowcoder_jobs",
+   "batch": "校招职位",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "",
+    "industry": "互联网综合 ",
+    "salary": "3-8K/月"
+   }
+  },
+  {
+   "company": "广东深蓝智汇信息技术服务有限公司",
+   "type": "互联网",
+   "location": "广州",
+   "positions": [
+    "校园代理"
+   ],
+   "publish_date": "2026-12-26",
+   "deadline": "2027-01-29",
+   "link": "https://www.nowcoder.com/jobs/detail/478078",
+   "source": "nowcoder_jobs",
+   "batch": "校招职位",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "",
+    "industry": "互联网综合 ",
+    "salary": "3-8K/月"
+   }
   },
   {
    "company": "重庆红宇精密工业集团有限公司",
@@ -264,8 +404,7 @@
     "major": "财务会计类、工商管理类、公共管理类、审计类、工商管理类、统计类",
     "industry": "制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "慧策（掌上先机）",
@@ -425,7 +564,8 @@
     "major": "药学类、物流类、财务会计类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国能浚县生物发电有限公司",
@@ -468,66 +608,6 @@
    }
   },
   {
-   "company": "厦门中远海运集装箱运输有限公司",
-   "type": "国企/央企",
-   "location": "厦门-思明区",
-   "positions": [
-    "法务风控岗"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-15",
-   "link": "https://www.iguopin.com/job/detail?id=233001203502418316",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "法学类、法律类",
-    "industry": "水上运输业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "厦门中远海运集装箱运输有限公司",
-   "type": "国企/央企",
-   "location": "厦门-思明区",
-   "positions": [
-    "综合管理岗（党群工作/行政工作方向）"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-15",
-   "link": "https://www.iguopin.com/job/detail?id=233002425689053444",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "哲学、政治学类、马克思主义理论类、教育学类、中国语言文学类、公共管理类、新闻传播、详见职位描述",
-    "industry": "水上运输业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "厦门中远海运集装箱运输有限公司",
-   "type": "国企/央企",
-   "location": "福建",
-   "positions": [
-    "客服单证操作岗（含福建省内网点）"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-15",
-   "link": "https://www.iguopin.com/job/detail?id=233002741318818047",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "专业不限",
-    "industry": "水上运输业",
-    "nature": "国企/央企"
-   }
-  },
-  {
    "company": "北京建筑机械化研究院有限公司",
    "type": "国企/央企",
    "location": "廊坊-广阳区",
@@ -562,46 +642,6 @@
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "机械类",
-    "industry": "科技推广和应用服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "北京建筑机械化研究院有限公司",
-   "type": "国企/央企",
-   "location": "廊坊-广阳区",
-   "positions": [
-    "智驾算法工程师"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-24",
-   "link": "https://www.iguopin.com/job/detail?id=232975769595284077",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "计算机类",
-    "industry": "科技推广和应用服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "北京建筑机械化研究院有限公司",
-   "type": "国企/央企",
-   "location": "廊坊-广阳区",
-   "positions": [
-    "机械工程师"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-24",
-   "link": "https://www.iguopin.com/job/detail?id=232976136965986558",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
     "major": "机械类",
     "industry": "科技推广和应用服务业",
     "nature": "国企/央企"
@@ -858,8 +898,7 @@
     "major": "自动化类、计算机类、电子信息类、电气类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "凤台中电生物质发电有限公司",
@@ -879,8 +918,7 @@
     "major": "财务会计类、金融类、经济学类、工商管理类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "云南锡业锡化工材料有限责任公司",
@@ -983,46 +1021,6 @@
    }
   },
   {
-   "company": "中国电建集团北京勘测设计研究院有限公司",
-   "type": "国企/央企",
-   "location": "南京-建邺区",
-   "positions": [
-    "资源规划岗-南京(J10630)"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-24",
-   "link": "https://www.iguopin.com/job/detail?id=233000087448455308",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "能源动力类",
-    "industry": "水利、环境和公共设施管理业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国电建集团北京勘测设计研究院有限公司",
-   "type": "国企/央企",
-   "location": "南京-建邺区",
-   "positions": [
-    "土建工程师-南京(J10629)"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-24",
-   "link": "https://www.iguopin.com/job/detail?id=233000540466841995",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "管理科学与工程类",
-    "industry": "水利、环境和公共设施管理业",
-    "nature": "国企/央企"
-   }
-  },
-  {
    "company": "中国对外贸易中心集团有限公司",
    "type": "国企/央企",
    "location": "广州-海珠区",
@@ -1038,66 +1036,6 @@
    "extra": {
     "education": "本科",
     "major": "交通运输类、公安技术类",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国对外贸易中心集团有限公司",
-   "type": "国企/央企",
-   "location": "广州-海珠区",
-   "positions": [
-    "法律事务"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981662340745356",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "公共管理类、法学类、政治学类",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国对外贸易中心集团有限公司",
-   "type": "国企/央企",
-   "location": "广州-海珠区",
-   "positions": [
-    "食品科学"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981632192092414",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "食品科学与工程类",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国对外贸易中心集团有限公司",
-   "type": "国企/央企",
-   "location": "广州-海珠区",
-   "positions": [
-    "数据分析"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981539430865150",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "数学类、统计学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
    }
@@ -1147,17 +1085,37 @@
    "type": "国企/央企",
    "location": "广州-海珠区",
    "positions": [
-    "设备管理"
+    "智慧建设"
    ],
    "publish_date": "2026-12-25",
    "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981577414481918",
+   "link": "https://www.iguopin.com/job/detail?id=232981566693840894",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "电气类",
+    "major": "电子信息类、计算机类",
+    "industry": "商务服务业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国对外贸易中心集团有限公司",
+   "type": "国企/央企",
+   "location": "广州-海珠区",
+   "positions": [
+    "展会服务"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-01-25",
+   "link": "https://www.iguopin.com/job/detail?id=232981692774619134",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "外国语言文学类、翻译类",
     "industry": "商务服务业",
     "nature": "国企/央企"
    }
@@ -1192,46 +1150,6 @@
    "publish_date": "2026-12-25",
    "deadline": "2027-01-25",
    "link": "https://www.iguopin.com/job/detail?id=232981680846018814",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "外国语言文学类、翻译类",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国对外贸易中心集团有限公司",
-   "type": "国企/央企",
-   "location": "广州-海珠区",
-   "positions": [
-    "智慧建设"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981566693840894",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "电子信息类、计算机类",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国对外贸易中心集团有限公司",
-   "type": "国企/央企",
-   "location": "广州-海珠区",
-   "positions": [
-    "展会服务"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-01-25",
-   "link": "https://www.iguopin.com/job/detail?id=232981692774619134",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -1283,6 +1201,106 @@
    }
   },
   {
+   "company": "中国化学工程第七建设有限公司",
+   "type": "国企/央企",
+   "location": "海外",
+   "positions": [
+    "电气技术（校招-海外岗）"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232952432622049288",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "工程施工",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国化学工程第七建设有限公司",
+   "type": "国企/央企",
+   "location": "海外",
+   "positions": [
+    "物资管理（校招-海外岗）"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232953003802368008",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "工程施工",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国化学工程第七建设有限公司",
+   "type": "国企/央企",
+   "location": "山西",
+   "positions": [
+    "计划管理（校招-海外岗）"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232952836248307852",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "工程施工",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国化学工程第七建设有限公司",
+   "type": "国企/央企",
+   "location": "海外",
+   "positions": [
+    "防腐保温管理（校招-海外岗）"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232952554810509709",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "工程施工",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国化学工程第七建设有限公司",
+   "type": "国企/央企",
+   "location": "浙江",
+   "positions": [
+    "土建技术（校招-海外岗）"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232952767461726468",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "详见职位描述",
+    "industry": "工程施工",
+    "nature": "国企/央企"
+   }
+  },
+  {
    "company": "中国中材海外科技发展有限公司",
    "type": "国企/央企",
    "location": "北京-丰台区",
@@ -1300,8 +1318,7 @@
     "major": "机械类、电气类",
     "industry": "土木工程建筑业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "东莞市步步高实验学校",
@@ -1488,26 +1505,6 @@
    "type": "国企/央企",
    "location": "锦州",
    "positions": [
-    "研发工程师"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-25",
-   "link": "https://www.iguopin.com/job/detail?id=232995303576308108",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "工学",
-    "industry": "交通运输、仓储和邮政业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "东方国际集装箱（锦州）有限公司",
-   "type": "国企/央企",
-   "location": "锦州",
-   "positions": [
     "销售管理岗"
    ],
    "publish_date": "2026-12-25",
@@ -1528,11 +1525,51 @@
    "type": "国企/央企",
    "location": "锦州",
    "positions": [
+    "研发工程师"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-25",
+   "link": "https://www.iguopin.com/job/detail?id=232995303576308108",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "工学",
+    "industry": "交通运输、仓储和邮政业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "东方国际集装箱（锦州）有限公司",
+   "type": "国企/央企",
+   "location": "锦州",
+   "positions": [
     "数字化转型工程师"
    ],
    "publish_date": "2026-12-25",
    "deadline": "2027-03-25",
    "link": "https://www.iguopin.com/job/detail?id=232996723180443656",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "工学",
+    "industry": "交通运输、仓储和邮政业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "东方国际集装箱（锦州）有限公司",
+   "type": "国企/央企",
+   "location": "锦州",
+   "positions": [
+    "机械工程师"
+   ],
+   "publish_date": "2026-12-25",
+   "deadline": "2027-03-25",
+   "link": "https://www.iguopin.com/job/detail?id=232994781704231172",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
@@ -1578,26 +1615,6 @@
    "deadline_note": "",
    "extra": {
     "education": "硕士",
-    "major": "详见职位描述",
-    "industry": "原材料及加工/模具",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "东方国际集装箱（连云港）有限公司",
-   "type": "国企/央企",
-   "location": "连云港-连云区",
-   "positions": [
-    "安全环保监管部安全环保管理岗"
-   ],
-   "publish_date": "2026-12-25",
-   "deadline": "2027-03-25",
-   "link": "https://www.iguopin.com/job/detail?id=232999301754656776",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
     "major": "详见职位描述",
     "industry": "原材料及加工/模具",
     "nature": "国企/央企"
@@ -1821,7 +1838,8 @@
     "major": "详见职位描述",
     "industry": "道路运输业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中旅汽车服务有限公司",
@@ -1841,7 +1859,8 @@
     "major": "详见职位描述",
     "industry": "道路运输业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中旅汽车服务有限公司",
@@ -1861,7 +1880,8 @@
     "major": "详见职位描述",
     "industry": "道路运输业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中旅协记货仓有限公司",
@@ -1881,7 +1901,8 @@
     "major": "详见职位描述",
     "industry": "装卸搬运和仓储业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中旅协记货仓有限公司",
@@ -1901,7 +1922,8 @@
     "major": "详见职位描述",
     "industry": "装卸搬运和仓储业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中国旅行社有限公司",
@@ -1921,7 +1943,8 @@
     "major": "专业不限",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "香港中国旅行社有限公司",
@@ -1941,7 +1964,8 @@
     "major": "详见职位描述",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -1961,8 +1985,7 @@
     "major": "财政学类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -1982,8 +2005,7 @@
     "major": "交通运输",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -2003,8 +2025,7 @@
     "major": "交通运输",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -2024,8 +2045,7 @@
     "major": "计算机类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -2045,8 +2065,7 @@
     "major": "法学",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "青岛中远海运物流有限公司",
@@ -2066,8 +2085,7 @@
     "major": "物流管理与工程类",
     "industry": "多式联运和运输代理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "重庆丽苑大酒店有限公司",
@@ -2087,7 +2105,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "西安高压电器研究院常州有限责任公司",
@@ -2107,8 +2126,7 @@
     "major": "电气类、机械类",
     "industry": "研究和试验发展",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "西安咸阳国际机场免税品有限公司",
@@ -2128,7 +2146,8 @@
     "major": "经济与贸易类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "自贡硬质合金有限责任公司",
@@ -2148,8 +2167,7 @@
     "major": "机械类、材料科学与工程类",
     "industry": "有色金属冶炼和压延加工业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "福建省旅游有限公司",
@@ -2169,7 +2187,8 @@
     "major": "旅游全类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "琼海海中免免税品有限公司",
@@ -2252,7 +2271,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "湖南黄金洞矿业有限责任公司",
@@ -2272,8 +2292,7 @@
     "major": "机械工程类",
     "industry": "采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "湖南黄金洞矿业有限责任公司",
@@ -2293,8 +2312,7 @@
     "major": "矿业类",
     "industry": "采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "港中旅（青岛）海泉湾有限公司",
@@ -2314,7 +2332,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "港中旅（珠海）海泉湾有限公司",
@@ -2439,7 +2458,8 @@
     "major": "机械类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳锦绣中华发展有限公司",
@@ -2459,7 +2479,8 @@
     "major": "专业不限、详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳锦绣中华发展有限公司",
@@ -2479,7 +2500,8 @@
     "major": "经济学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳锦绣中华发展有限公司",
@@ -2499,7 +2521,8 @@
     "major": "专业不限、详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳维景京华酒店有限公司",
@@ -2519,7 +2542,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳维景京华酒店有限公司",
@@ -2539,7 +2563,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳维景京华酒店有限公司",
@@ -2559,7 +2584,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳维景京华酒店有限公司",
@@ -2579,7 +2605,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "深圳凯盛科技工程有限公司",
@@ -2599,8 +2626,7 @@
     "major": "材料科学与工程类、材料与化工类、非金属材料类",
     "industry": "专业技术服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "深圳中免俪乐廊商贸有限公司",
@@ -2641,7 +2667,8 @@
     "major": "建筑学类",
     "industry": "文化艺术业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "海口睿景酒店管理有限责任公司",
@@ -2661,7 +2688,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "海口市龙兴投资发展有限公司",
@@ -2680,6 +2708,47 @@
     "education": "本科",
     "major": "",
     "industry": "农业",
+    "nature": "国企/央企"
+   },
+   "stale": true
+  },
+  {
+   "company": "海南省钻石珠宝有限公司",
+   "type": "国企/央企",
+   "location": "海口-美兰区",
+   "positions": [
+    "产业发展部实习生"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-01-08",
+   "link": "https://www.iguopin.com/job/detail?id=232842555883001864",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "批发业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "海南省钻石珠宝有限公司",
+   "type": "国企/央企",
+   "location": "海口-美兰区",
+   "positions": [
+    "人事岗实习生"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-01-08",
+   "link": "https://www.iguopin.com/job/detail?id=232841526701463560",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "",
+    "industry": "批发业",
     "nature": "国企/央企"
    }
   },
@@ -2701,29 +2770,27 @@
     "major": "",
     "industry": "批发业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
-   "company": "海南省钻石珠宝有限公司",
+   "company": "海南省登记结算有限责任公司",
    "type": "国企/央企",
-   "location": "海口-美兰区",
+   "location": "海口-龙华区",
    "positions": [
-    "人事岗实习生"
+    "财务岗实习生"
    ],
    "publish_date": "2026-12-24",
-   "deadline": "2027-01-08",
-   "link": "https://www.iguopin.com/job/detail?id=232841526701463560",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=232847838525004031",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
     "major": "",
-    "industry": "批发业",
+    "industry": "金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "海免（海口）免税店有限公司",
@@ -2743,7 +2810,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "海免海口美兰机场免税店有限公司",
@@ -2763,7 +2831,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "济南维旅酒店管理有限公司",
@@ -2783,7 +2852,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "江西星子庐山秀峰客运索道有限公司",
@@ -2803,7 +2873,8 @@
     "major": "详见职位描述",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "株洲硬质合金集团有限公司",
@@ -2844,7 +2915,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "杭州维景大酒店有限公司",
@@ -2864,7 +2936,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "易普力股份有限公司",
@@ -2884,8 +2957,7 @@
     "major": "工商管理类",
     "industry": "其他采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "易普力股份有限公司",
@@ -2905,8 +2977,7 @@
     "major": "经济学类",
     "industry": "其他采矿业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "昆明中国国际旅行社有限公司",
@@ -2996,7 +3067,7 @@
    "type": "互联网",
    "location": "深圳",
    "positions": [
-    "CNC/数控初中级"
+    "CNC/数控学徒/初级/中级"
    ],
    "publish_date": "2026-12-24",
    "deadline": "2029-01-24",
@@ -3029,7 +3100,8 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "宁波澜湾酒店商业管理有限公司",
@@ -3091,7 +3163,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "宁波海泉湾万怡酒店",
@@ -3111,7 +3184,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "宁波杭州湾新区港中旅实业投资有限公司",
@@ -3131,7 +3205,8 @@
     "major": "详见职位描述",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "宁波杭州湾新区港中旅实业投资有限公司",
@@ -3151,7 +3226,8 @@
     "major": "土木工程类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国能蒙城生物发电有限公司",
@@ -3171,8 +3247,7 @@
     "major": "财务会计类、金融类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国能生物发电集团有限公司",
@@ -3192,8 +3267,7 @@
     "major": "金融类、经济学全类、工商管理类、财务会计类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国能南部生物发电有限公司",
@@ -3213,8 +3287,7 @@
     "major": "审计类、工商管理类、金融学类、财政学类、经济学类、会计类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "吉林省松花湖国际度假区开发有限公司",
@@ -3234,7 +3307,8 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "吉林省松花湖国际度假区开发有限公司",
@@ -3254,7 +3328,8 @@
     "major": "新闻传播学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "吉林省松花湖国际度假区开发有限公司",
@@ -3274,7 +3349,8 @@
     "major": "工商管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "吉林省松花湖国际度假区开发有限公司",
@@ -3294,7 +3370,8 @@
     "major": "机械工程类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "吉林省松花湖国际度假区开发有限公司",
@@ -3314,7 +3391,8 @@
     "major": "机械工程类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "博朗康乐文化管理有限公司",
@@ -3355,7 +3433,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京维景国际大酒店有限责任公司",
@@ -3375,7 +3454,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京维景国际大酒店有限责任公司",
@@ -3395,7 +3475,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京维景国际大酒店有限责任公司",
@@ -3415,7 +3496,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京环境特性研究所",
@@ -3435,8 +3517,7 @@
     "major": "计算机科学与技术类",
     "industry": "航天",
     "nature": "事业单位"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京掌上先机网络科技有限公司",
@@ -3472,7 +3553,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京广安门维景国际大酒店有限公司",
@@ -3492,7 +3574,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京广安门维景国际大酒店有限公司",
@@ -3511,26 +3594,6 @@
     "education": "本科",
     "major": "专业不限",
     "industry": "住宿业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "北京外企人力资源服务有限公司海淀分公司",
-   "type": "国企/央企",
-   "location": "北京-海淀区",
-   "positions": [
-    "人力资源业务助理实习生（中关村办公）"
-   ],
-   "publish_date": "2026-12-24",
-   "deadline": "2027-01-18",
-   "link": "https://www.iguopin.com/job/detail?id=223394584401545898",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "专业不限",
-    "industry": "商务服务业",
     "nature": "国企/央企"
    },
    "stale": true
@@ -3553,29 +3616,7 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "北京外企人力资源服务有限公司海淀分公司",
-   "type": "国企/央企",
-   "location": "北京-朝阳区",
-   "positions": [
-    "人力资源业务助理实习生（百子湾办公）"
-   ],
-   "publish_date": "2026-12-24",
-   "deadline": "2027-01-18",
-   "link": "https://www.iguopin.com/job/detail?id=223394507478010533",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "专业不限",
-    "industry": "商务服务业",
-    "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京卓众出版有限公司",
@@ -3595,8 +3636,7 @@
     "major": "专业不限、详见职位描述",
     "industry": "文化、体育和娱乐业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京丽都皇冠假日酒店",
@@ -3616,7 +3656,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "佳富物业服务有限公司",
@@ -3636,7 +3677,8 @@
     "major": "计算机科学与技术类",
     "industry": "居民服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "佛罗伦（中国）有限公司",
@@ -3656,8 +3698,7 @@
     "major": "详见职位描述",
     "industry": "租赁和商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "五矿发展股份有限公司",
@@ -3677,8 +3718,7 @@
     "major": "",
     "industry": "其他",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "云南源鑫炭素有限公司",
@@ -3698,8 +3738,7 @@
     "major": "机械类、电气类、自动化类、能源动力类",
     "industry": "其他制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "九龙维景酒店",
@@ -3719,7 +3758,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "九龙维景酒店",
@@ -3739,7 +3779,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "乌鲁木齐市中免免税品有限责任公司",
@@ -3759,7 +3800,8 @@
     "major": "经济与贸易类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "丽都饭店有限公司",
@@ -3779,7 +3821,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "丽都饭店有限公司",
@@ -3799,7 +3842,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "丽都饭店有限公司",
@@ -3819,7 +3863,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中远海运科技股份有限公司",
@@ -3839,8 +3884,7 @@
     "major": "计算机科学与技术类、交通运输类、信息与通信工程类、控制科学与工程类、计算机科学与技术类、交通运输工程类、管理科学与工程类",
     "industry": "水上运输业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中远海运工程物流有限公司",
@@ -3863,6 +3907,46 @@
    }
   },
   {
+   "company": "中远海运工程物流有限公司",
+   "type": "国企/央企",
+   "location": "北京",
+   "positions": [
+    "审计岗-专员岗（2027校招）"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232836306672027794",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "审计类",
+    "industry": "道路运输业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中远海运工程物流有限公司",
+   "type": "国企/央企",
+   "location": "北京",
+   "positions": [
+    "工程物流数科岗-专员岗（2027校招）"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-03-24",
+   "link": "https://www.iguopin.com/job/detail?id=232835631003207826",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "理学",
+    "industry": "道路运输业",
+    "nature": "国企/央企"
+   }
+  },
+  {
    "company": "中航通飞华南飞机工业有限公司",
    "type": "国企/央企",
    "location": "珠海-金湾区",
@@ -3880,8 +3964,7 @@
     "major": "航空航天类、工业工程类、管理科学与工程类、管理科学与工程类",
     "industry": "制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中核同创（上海）科技发展有限公司",
@@ -3921,7 +4004,8 @@
     "major": "法学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（广州）实业发展有限公司",
@@ -3941,7 +4025,8 @@
     "major": "土木工程类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（广州）实业发展有限公司",
@@ -3961,7 +4046,8 @@
     "major": "土木工程类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -3981,7 +4067,8 @@
     "major": "详见职位描述",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -4001,7 +4088,8 @@
     "major": "哲学类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -4021,7 +4109,8 @@
     "major": "旅游全类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -4041,7 +4130,8 @@
     "major": "财政学类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -4061,7 +4151,8 @@
     "major": "旅游全类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -4081,7 +4172,8 @@
     "major": "金融学类",
     "industry": "娱乐业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（咸阳）海泉湾有限公司",
@@ -4101,7 +4193,8 @@
     "major": "详见职位描述",
     "industry": "餐饮业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（咸阳）海泉湾有限公司",
@@ -4121,7 +4214,8 @@
     "major": "详见职位描述",
     "industry": "餐饮业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（北京）自驾旅游管理有限公司",
@@ -4141,7 +4235,8 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（云南）旅游发展有限公司",
@@ -4161,7 +4256,8 @@
     "major": "安全科学与工程类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（三亚）置业有限公司",
@@ -4181,7 +4277,8 @@
     "major": "工商管理类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅（三亚）置业有限公司",
@@ -4201,7 +4298,8 @@
     "major": "土木工程类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅西南（重庆）旅游发展有限公司",
@@ -4221,7 +4319,8 @@
     "major": "会计类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅港澳文旅控股有限公司",
@@ -4241,7 +4340,8 @@
     "major": "详见职位描述",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅港澳文旅控股有限公司",
@@ -4261,7 +4361,8 @@
     "major": "详见职位描述",
     "industry": "其他",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅泸沽湖（丽江）旅游发展有限公司",
@@ -4281,7 +4382,8 @@
     "major": "详见职位描述",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅泸沽湖（丽江）旅游发展有限公司",
@@ -4301,7 +4403,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅森泊（深圳）旅游度假有限公司",
@@ -4321,7 +4424,8 @@
     "major": "信息与通信工程类",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅星相伴慈善基金会",
@@ -4341,7 +4445,8 @@
     "major": "详见职位描述",
     "industry": "居民服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅旅行共享服务技术（北京）有限公司",
@@ -4361,7 +4466,8 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅旅行互联科技（北京）有限公司",
@@ -4381,7 +4487,8 @@
     "major": "专业不限",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅新川（成都）置业有限公司",
@@ -4422,7 +4529,8 @@
     "major": "文物类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅数智科技（深圳）有限公司",
@@ -4442,7 +4550,8 @@
     "major": "计算机科学与技术类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅数智科技（深圳）有限公司",
@@ -4462,7 +4571,8 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅数智科技（深圳）有限公司",
@@ -4482,7 +4592,8 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅快线运输（珠海）有限公司",
@@ -4523,7 +4634,8 @@
     "major": "专业不限",
     "industry": "道路运输业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅广西德天瀑布旅游开发有限公司",
@@ -4543,7 +4655,8 @@
     "major": "专业不限",
     "industry": "其他服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅广西德天瀑布旅游开发有限公司",
@@ -4563,7 +4676,8 @@
     "major": "专业不限",
     "industry": "其他服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅广西德天瀑布旅游开发有限公司",
@@ -4583,7 +4697,8 @@
     "major": "电气类",
     "industry": "其他服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅广西德天瀑布旅游开发有限公司",
@@ -4603,7 +4718,8 @@
     "major": "工商管理类",
     "industry": "其他服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅好时光旅行服务（北京）有限公司",
@@ -4644,7 +4760,8 @@
     "major": "专业不限",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅国际会议展览有限公司上海分公司",
@@ -4664,7 +4781,8 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅国际会议展览有限公司",
@@ -4684,7 +4802,8 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅商务旅行服务有限公司",
@@ -4704,7 +4823,8 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中旅商务旅行服务有限公司",
@@ -4723,6 +4843,27 @@
     "education": "本科",
     "major": "旅游管理类",
     "industry": "商务服务业",
+    "nature": "国企/央企"
+   },
+   "stale": true
+  },
+  {
+   "company": "中建电子商务有限责任公司",
+   "type": "国企/央企",
+   "location": "成都-武侯区",
+   "positions": [
+    "新媒体运营实习生"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=232809030945343886",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "专业不限",
+    "industry": "互联网和相关服务",
     "nature": "国企/央企"
    }
   },
@@ -4744,8 +4885,7 @@
     "major": "土木建筑全类、建筑工程管理类",
     "industry": "金属制品业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中建五洲工程装备有限公司",
@@ -4765,8 +4905,7 @@
     "major": "机械设计制造类、装备制造全类",
     "industry": "金属制品业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中建五洲工程装备有限公司",
@@ -4786,8 +4925,7 @@
     "major": "安全科学与工程类",
     "industry": "金属制品业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中建五洲工程装备有限公司",
@@ -4807,8 +4945,7 @@
     "major": "建设工程管理类",
     "industry": "金属制品业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国铝业集团有限公司",
@@ -4828,8 +4965,7 @@
     "major": "外国语言文学类",
     "industry": "制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国联通总部",
@@ -4851,6 +4987,26 @@
     "nature": "国企/央企"
    },
    "stale": true
+  },
+  {
+   "company": "中国矿产资源集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "技术架构组开发工程师岗（主管）"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-01-12",
+   "link": "https://www.iguopin.com/job/detail?id=232818910880077822",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "计算机科学与技术类、软件工程类",
+    "industry": "贸易/进出口",
+    "nature": "国企/央企"
+   }
   },
   {
    "company": "中国矿产资源集团有限公司",
@@ -4877,17 +5033,37 @@
    "type": "国企/央企",
    "location": "雄安新区",
    "positions": [
-    "技术架构组开发工程师岗（主管）"
+    "数据产品组产品工程师岗（主管）"
    ],
    "publish_date": "2026-12-24",
    "deadline": "2027-01-12",
-   "link": "https://www.iguopin.com/job/detail?id=232818910880077822",
+   "link": "https://www.iguopin.com/job/detail?id=232818867359975821",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "硕士",
-    "major": "计算机科学与技术类、软件工程类",
+    "major": "统计学类、数学类、国际商务类、计算机类、矿业类",
+    "industry": "贸易/进出口",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中国矿产资源集团有限公司",
+   "type": "国企/央企",
+   "location": "雄安新区",
+   "positions": [
+    "运营管理部综合处运行协调岗（主管）"
+   ],
+   "publish_date": "2026-12-24",
+   "deadline": "2027-01-12",
+   "link": "https://www.iguopin.com/job/detail?id=232818805720484240",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "工商管理类、社会学类、中国语言文学类、经济学类、国际商务类、冶金工程类、物流类",
     "industry": "贸易/进出口",
     "nature": "国企/央企"
    }
@@ -4910,8 +5086,7 @@
     "major": "机械类、仪器类",
     "industry": "建筑业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国电建集团山东电力建设有限公司",
@@ -4931,8 +5106,7 @@
     "major": "电气类、自动化类",
     "industry": "建筑业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国旅行社总社（上海）有限公司江苏分公司",
@@ -4952,7 +5126,8 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国旅游集团酒店控股有限公司",
@@ -4975,46 +5150,6 @@
    }
   },
   {
-   "company": "中国旅游集团酒店控股有限公司",
-   "type": "国企/央企",
-   "location": "北京-西城区",
-   "positions": [
-    "BU拓展"
-   ],
-   "publish_date": "2026-12-24",
-   "deadline": "2027-04-30",
-   "link": "https://www.iguopin.com/job/detail?id=221893390738916856",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "专业不限",
-    "industry": "住宿业",
-    "nature": "国企/央企"
-   }
-  },
-  {
-   "company": "中国旅游集团酒店控股有限公司",
-   "type": "国企/央企",
-   "location": "北京-西城区",
-   "positions": [
-    "战略规划岗"
-   ],
-   "publish_date": "2026-12-24",
-   "deadline": "2027-04-30",
-   "link": "https://www.iguopin.com/job/detail?id=221893389312853496",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "金融类",
-    "industry": "住宿业",
-    "nature": "国企/央企"
-   }
-  },
-  {
    "company": "中国旅游集团投资和资产管理有限公司",
    "type": "国企/央企",
    "location": "北京-西城区",
@@ -5032,7 +5167,8 @@
     "major": "计算机类",
     "industry": "住宿和餐饮业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国旅游集团中免股份有限公司上海数字科技分公司",
@@ -5052,7 +5188,8 @@
     "major": "详见职位描述",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国旅游集团中免股份有限公司",
@@ -5072,7 +5209,8 @@
     "major": "详见职位描述",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国国际旅行社总社有限公司",
@@ -5092,7 +5230,8 @@
     "major": "外国语言文学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国国际旅行社总社有限公司",
@@ -5112,7 +5251,8 @@
     "major": "外国语言文学类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国国旅（江苏）国际旅行社有限公司",
@@ -5132,7 +5272,8 @@
     "major": "旅游管理类",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海口）国际免税城有限公司",
@@ -5152,7 +5293,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海南）数字科技有限公司",
@@ -5172,7 +5314,8 @@
     "major": "电子信息类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海南）数字科技有限公司",
@@ -5192,7 +5335,8 @@
     "major": "电子信息类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（海南）数字科技有限公司",
@@ -5212,7 +5356,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（杭州）免税品有限公司",
@@ -5253,7 +5398,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免（北京）商贸有限公司",
@@ -5294,7 +5440,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -5314,7 +5461,8 @@
     "major": "电子信息类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -5334,7 +5482,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -5354,7 +5503,8 @@
     "major": "详见职位描述",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -5374,7 +5524,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（海南）运营总部有限公司",
@@ -5394,7 +5545,8 @@
     "major": "工商管理类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（北京）免税品有限公司",
@@ -5414,7 +5566,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（上海）免税品有限公司",
@@ -5434,7 +5587,8 @@
     "major": "专业不限",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团（上海）免税品有限公司",
@@ -5454,7 +5608,8 @@
     "major": "详见职位描述",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团昆明机场免税品有限公司",
@@ -5474,7 +5629,8 @@
     "major": "工商管理类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免集团三亚市内免税店有限公司",
@@ -5536,7 +5692,8 @@
     "major": "电子商务类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免日上互联科技有限公司",
@@ -5556,7 +5713,8 @@
     "major": "物流管理与工程类",
     "industry": "软件和信息技术服务业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免投资发展有限公司",
@@ -5618,7 +5776,8 @@
     "major": "经济与贸易类",
     "industry": "零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中免凤凰机场免税品有限公司",
@@ -5638,7 +5797,8 @@
     "major": "专业不限",
     "industry": "批发和零售业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "东方艺术大厦有限公司北京希尔顿酒店",
@@ -5658,7 +5818,8 @@
     "major": "专业不限",
     "industry": "住宿业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "上海振华重工（集团）股份有限公司",
@@ -5739,8 +5900,7 @@
     "major": "",
     "industry": "体育",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海中酒维旅酒店管理有限公司",
@@ -6263,24 +6423,25 @@
     "major": "材料类、机械类",
     "industry": "有色金属冶炼和压延加工业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "南京中电熊猫晶体科技有限公司",
    "type": "国企/央企",
-   "location": "南京",
+   "location": "南京-栖霞区",
    "positions": [
-    "销售工程师2026届"
+    "工艺工程师2026届"
    ],
    "publish_date": "2026-12-23",
    "deadline": "2027-03-22",
-   "link": "https://www.iguopin.com/job/detail?id=232670375610161160",
+   "link": "https://www.iguopin.com/job/detail?id=232670841899321484",
    "source": "iguopin",
    "batch": "国聘",
    "deadline_note": "",
    "extra": {
     "education": "本科",
-    "major": "光学工程类、信息与通信工程类、电子信息类、材料类、自动化类、航空航天类、工商管理类、机械类",
+    "major": "电子信息类、集成电路类、材料类、电子信息类",
     "industry": "电子",
     "nature": "国企/央企"
    }
@@ -6303,7 +6464,8 @@
     "major": "药学类、中药学类、基础医学类、生物医学工程类、护理学类、医学技术类、生物技术类",
     "industry": "医疗/护理/卫生",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "北京青云航空仪表有限公司",
@@ -6323,8 +6485,7 @@
     "major": "软件工程类",
     "industry": "船舶/航空/航天",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "北京掌上先机网络科技有限公司",
@@ -6397,7 +6558,8 @@
     "major": "工商管理类、经济学类、统计学类、应用统计类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中材技术服务（北京）有限公司",
@@ -6417,7 +6579,8 @@
     "major": "审计类、财务会计类、金融类、会计类",
     "industry": "批发业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中外运集装箱运输有限公司",
@@ -6521,7 +6684,8 @@
     "major": "",
     "industry": "计算机、通信和其他电子设备制造业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6541,7 +6705,8 @@
     "major": "机械类、化学类、材料科学与工程类、材料与化工类、能源动力类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6561,7 +6726,8 @@
     "major": "航空宇航科学与技术类、机械工程类、能源动力类、材料科学与工程类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6581,7 +6747,8 @@
     "major": "电气工程类、能源动力类、航空宇航科学与技术类、控制科学与工程类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6601,7 +6768,8 @@
     "major": "安全科学与工程类、资源与环境类、动力工程及工程热物理类、能源动力类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6621,7 +6789,8 @@
     "major": "能源动力类、动力工程及工程热物理类、机械类、力学类（工学）",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国联合重型燃气轮机技术有限公司",
@@ -6641,7 +6810,8 @@
     "major": "法学类、法律类、知识产权类、国际事务类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中国矿产资源集团有限公司",
@@ -6661,8 +6831,7 @@
     "major": "翻译类",
     "industry": "贸易/进出口",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国农业再保险股份有限公司",
@@ -6682,8 +6851,7 @@
     "major": "",
     "industry": "保险业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海远洋运输有限公司",
@@ -6703,7 +6871,8 @@
     "major": "交通运输类",
     "industry": "交通运输、仓储和邮政业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "上海南华国际物流有限公司",
@@ -8194,27 +8363,6 @@
    "type": "国企/央企",
    "location": "赞比亚",
    "positions": [
-    "电气工程师"
-   ],
-   "publish_date": "2026-12-21",
-   "deadline": "2027-03-20",
-   "link": "https://www.iguopin.com/job/detail?id=232468648529234062",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "电气工程类、电气类、自动化类",
-    "industry": "有色金属矿采选业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中色卢安夏铜业有限公司",
-   "type": "国企/央企",
-   "location": "赞比亚",
-   "positions": [
     "选矿工程师"
    ],
    "publish_date": "2026-12-21",
@@ -8226,6 +8374,26 @@
    "extra": {
     "education": "硕士",
     "major": "金属与非金属矿类、矿业类",
+    "industry": "有色金属矿采选业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "中色卢安夏铜业有限公司",
+   "type": "国企/央企",
+   "location": "赞比亚",
+   "positions": [
+    "电气工程师"
+   ],
+   "publish_date": "2026-12-21",
+   "deadline": "2027-03-20",
+   "link": "https://www.iguopin.com/job/detail?id=232468648529234062",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "电气工程类、电气类、自动化类",
     "industry": "有色金属矿采选业",
     "nature": "国企/央企"
    },
@@ -13917,7 +14085,8 @@
     "major": "金融类、税务类、经济学类、财政学类、金融学类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国能生物发电集团（蚌埠）海华绿色能源有限公司",
@@ -16573,6 +16742,26 @@
     "nature": "国企/央企"
    },
    "stale": true
+  },
+  {
+   "company": "创元期货股份有限公司太仓分公司",
+   "type": "国企/央企",
+   "location": "苏州-太仓市",
+   "positions": [
+    "客户服务综合岗"
+   ],
+   "publish_date": "2026-12-14",
+   "deadline": "2027-03-11",
+   "link": "https://www.iguopin.com/job/detail?id=231411561011348752",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "本科",
+    "major": "金融学类",
+    "industry": "其他金融业",
+    "nature": "国企/央企"
+   }
   },
   {
    "company": "中铁云南建设投资有限公司(中铁云投)",
@@ -22830,8 +23019,7 @@
     "major": "会计类、财务会计类",
     "industry": "电力、热力、燃气及水生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国电投绿色能源股份有限公司",
@@ -22851,8 +23039,7 @@
     "major": "法学类、法律类",
     "industry": "电力、热力、燃气及水生产和供应业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "国电投绿色能源股份有限公司",
@@ -22997,8 +23184,7 @@
     "major": "计算机类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "华侨城集团有限公司",
@@ -26668,7 +26854,8 @@
     "major": "",
     "industry": "电商",
     "salary": ""
-   }
+   },
+   "stale": true
   },
   {
    "company": "中铁山桥（南通）有限公司",
@@ -26751,7 +26938,8 @@
     "major": "管理科学与工程类、电气工程类、电气类、工程管理类",
     "industry": "房屋建筑业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中建轨道电气化工程有限公司",
@@ -27422,8 +27610,7 @@
     "major": "",
     "industry": "商务服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中国建筑标准设计研究院有限公司",
@@ -27464,8 +27651,7 @@
     "major": "法律类、民商法学类、国际法学类、知识产权类、经济法学类、诉讼法学类、法学类",
     "industry": "建筑业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中交四航局总承包工程公司有限公司",
@@ -28836,8 +29022,7 @@
     "major": "会计类、财务会计类、金融类",
     "industry": "金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中邮建技术有限公司",
@@ -32499,8 +32684,7 @@
     "major": "基础医学类、食品科学与工程类、食品与营养类",
     "industry": "科技推广和应用服务业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "中旅（宁夏）沙坡头旅游景区有限公司",
@@ -49816,6 +50000,26 @@
    "type": "国企/央企",
    "location": "上海",
    "positions": [
+    "购销执行岗（数据统计分析方向）"
+   ],
+   "publish_date": "2026-11-18",
+   "deadline": "2026-12-31",
+   "link": "https://www.iguopin.com/job/detail?id=227624339665587337",
+   "source": "iguopin",
+   "batch": "国聘",
+   "deadline_note": "",
+   "extra": {
+    "education": "硕士",
+    "major": "应用统计类",
+    "industry": "电力、热力生产和供应业",
+    "nature": "国企/央企"
+   }
+  },
+  {
+   "company": "国家电投集团铝业国际贸易有限公司",
+   "type": "国企/央企",
+   "location": "上海",
+   "positions": [
     "进出口业务管理（财务方向）"
    ],
    "publish_date": "2026-11-18",
@@ -65339,8 +65543,7 @@
     "major": "气象类、机械类、控制科学与工程类、电气类、电气工程类",
     "industry": "电气机械和器材制造业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "赛鼎工程有限公司",
@@ -75770,7 +75973,8 @@
     "major": "电子信息类、核科学与技术类、计算机科学与技术类、电子科学与技术类、信息与通信工程类",
     "industry": "电力、热力生产和供应业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "国家电投集团钍基能源科技有限公司",
@@ -76458,8 +76662,7 @@
     "major": "专业不限、详见职位描述",
     "industry": "其他金融业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "上海核工程研究设计院股份有限公司",
@@ -81566,7 +81769,8 @@
     "major": "工商管理类",
     "industry": "房地产业",
     "nature": "国企/央企"
-   }
+   },
+   "stale": true
   },
   {
    "company": "中铁置业集团有限公司",
@@ -82590,8 +82794,7 @@
     "major": "材料与化工类、冶金工程类、材料类",
     "industry": "生态保护和环境治理业",
     "nature": "国企/央企"
-   },
-   "stale": true
+   }
   },
   {
    "company": "杭州美仪自动化技术股份有限公司",
@@ -94300,7 +94503,8 @@
     "major": "",
     "industry": "企业服务",
     "salary": "2-3K/月"
-   }
+   },
+   "stale": true
   },
   {
    "company": "邦普循环",
@@ -94772,7 +94976,8 @@
    "source": "nowcoder",
    "batch": "",
    "deadline_note": "",
-   "extra": {}
+   "extra": {},
+   "stale": true
   },
   {
    "company": "深圳一博科技股份有限公司",
@@ -97670,26 +97875,6 @@
    "type": "民企",
    "location": "上海",
    "positions": [
-    "VLA算法工程师"
-   ],
-   "publish_date": "2026-10-27",
-   "deadline": "2027-01-30",
-   "link": "https://www.nowcoder.com/jobs/detail/472666",
-   "source": "nowcoder_jobs",
-   "batch": "校招职位",
-   "deadline_note": "",
-   "extra": {
-    "education": "",
-    "major": "",
-    "industry": "企业服务",
-    "salary": "18-30K/月"
-   }
-  },
-  {
-   "company": "上海元思无界信息科技有限公司",
-   "type": "民企",
-   "location": "上海",
-   "positions": [
     "仿真算法工程师",
     "2027届"
    ],
@@ -97705,6 +97890,27 @@
     "industry": "企业服务",
     "salary": "18-30K/月"
    }
+  },
+  {
+   "company": "上海元思无界信息科技有限公司",
+   "type": "民企",
+   "location": "上海",
+   "positions": [
+    "VLA算法工程师"
+   ],
+   "publish_date": "2026-10-27",
+   "deadline": "2027-01-30",
+   "link": "https://www.nowcoder.com/jobs/detail/472666",
+   "source": "nowcoder_jobs",
+   "batch": "校招职位",
+   "deadline_note": "",
+   "extra": {
+    "education": "",
+    "major": "",
+    "industry": "企业服务",
+    "salary": "18-30K/月"
+   },
+   "stale": true
   },
   {
    "company": "上海元思无界信息科技有限公司",
@@ -147880,164 +148086,6 @@
    "batch": "",
    "deadline_note": "",
    "extra": {},
-   "stale": true
-  },
-  {
-   "company": "航天科工武汉磁电有限责任公司",
-   "type": "国企/央企",
-   "location": "武汉市-武汉东湖新技术开发区",
-   "positions": [
-    "技术开发（结构件隐身设计）"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2026-12-25",
-   "link": "https://www.iguopin.com/job/detail?id=220136416238109698",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "电子科学与技术类、材料科学与工程类",
-    "industry": "研究和试验发展",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "航天科工武汉磁电有限责任公司",
-   "type": "国企/央企",
-   "location": "武汉市-武汉东湖新技术开发区",
-   "positions": [
-    "技术研发（吸波贴片）"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2026-12-25",
-   "link": "https://www.iguopin.com/job/detail?id=220136064503776260",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "硕士",
-    "major": "材料科学与工程类、材料类",
-    "industry": "研究和试验发展",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "太平人寿保险有限公司青岛分公司",
-   "type": "国企/央企",
-   "location": "青岛-平度市",
-   "positions": [
-    "实习生-平度"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2026-11-01",
-   "link": "https://www.iguopin.com/job/detail?id=220037531679327216",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "本科",
-    "major": "",
-    "industry": "保险业",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红峡化工有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "一线技能岗"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2026-10-31",
-   "link": "https://www.iguopin.com/job/detail?id=220123827839960065",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "大专",
-    "major": "材料类、化学类、机械类、自动化类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "内蒙古航天红峡化工有限公司",
-   "type": "国企/央企",
-   "location": "呼和浩特-赛罕区",
-   "positions": [
-    "一线技能岗"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2026-10-20",
-   "link": "https://www.iguopin.com/job/detail?id=220123827839960065",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "大专",
-    "major": "材料类、化学类、机械类、自动化类",
-    "industry": "航天",
-    "nature": "国企/央企"
-   },
-   "stale": true
-  },
-  {
-   "company": "中石化中原石油工程有限公司",
-   "type": "民企",
-   "location": "沙特、科威特、河南、四川、重庆、新疆、陕西、内蒙等",
-   "positions": [
-    "石油工程技术岗"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": null,
-   "link": "https://job.xju.edu.cn/Web/Employ/NetEmployDetails?VFSbpuR8Sn_db_hKIlbps1sD2YMh_CP0BRJH1XI-zi0=.shtml",
-   "source": "xinjiang_xju",
-   "batch": "本地招聘",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
-  },
-  {
-   "company": "中石化中原石油工程有限公司",
-   "type": "民企",
-   "location": "沙特、科威特、河南、四川、重庆、新疆、陕西、内蒙等",
-   "positions": [
-    "石油工程技术岗（三地生）"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": null,
-   "link": "https://job.xju.edu.cn/Web/Employ/NetEmployDetails?VFSbpuR8Sn_db_hKIlbps_Remjq0dSWTfX6wnOEmdbI=.shtml",
-   "source": "xinjiang_xju",
-   "batch": "本地招聘",
-   "deadline_note": "",
-   "extra": {},
-   "stale": true
-  },
-  {
-   "company": "中国联合网络通信有限公司西藏自治区分公司",
-   "type": "国企/央企",
-   "location": "拉萨-城关区",
-   "positions": [
-    "无线网优与应急通信岗"
-   ],
-   "publish_date": "2026-09-27",
-   "deadline": "2027-08-31",
-   "link": "https://www.iguopin.com/job/detail?id=220122282238936068",
-   "source": "iguopin",
-   "batch": "国聘",
-   "deadline_note": "",
-   "extra": {
-    "education": "",
-    "major": "",
-    "industry": "互联网和相关服务",
-    "nature": "国企/央企"
-   },
    "stale": true
   },
   {
